@@ -256,6 +256,6 @@
   "tools/host_tests.py": "e43ded8e23904f2f059c5061dae737418a4cf5ed45d2aca6a84bec8b0c426dce",
   "tools/release.py": "e295cfb3ccbee35683476b2ac42d635e961d52229de3fd938ccce85dcd19e21d",
   "tools/report_uart.py": "1cba9d4c414a050614f92452d42363631768e7a40c427fc334de56a00df731c6",
-  "UART_REPORT_GUIDE.md": "8dce344ed786392391d372a270bddd1619ac78615e06ea27124dfca822e3dc03",
+  "UART_REPORT_GUIDE.md": "8aac587fdf804c73304e8f2bfc40824b512ee284a3b52eee37619f6357dc47d4",
   "WIRING_DIRECT.md": "5c0e001ef1fa957691bd29437c7ae5ec36f811c186ae471fd3fbb3dd02f74639"
 }

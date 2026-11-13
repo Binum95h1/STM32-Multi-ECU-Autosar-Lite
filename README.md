@@ -60,7 +60,7 @@ Choose fresh output directory names for each run. Outputs stay under ignored `re
 | Snapshot | Evidence scope |
 | --- | --- |
 | R2D140 historical hardware baseline | Supplied build and matching flash/readback records; the original review also reports bench observations. Selected historical JSON summaries are retained in [`evidence/r2d140_baseline`](evidence/r2d140_baseline). |
-| R2D141 REPORT1 | The original package records 51 host suites / 422 process runs and leaves ARM build and board acceptance pending. Repository validation is recorded separately in [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
+| R2D141 REPORT1 | Fresh checks passed: 51 host suites / 422 process runs with UBSan in GitHub Actions, and 3/3 ARM images for both `logic` and `run` on Windows and Linux. Board acceptance remains pending. Details: [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
 | Earlier six-firmware comparison | Saved ARM build and native parity results under the original `evidence/` directories; see [benchmark documentation](docs/BENCHMARK.md). |
 
 Programming/readback verifies image integrity; it does not establish runtime acceptance. Host tests use deterministic mocks and register models. Physical fault injection, UART transport integrity, timing/jitter, runtime stack high water and complete endurance acceptance remain open. Historical R2D140 evidence must not be relabelled as R2D141 hardware results.

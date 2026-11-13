@@ -29,7 +29,7 @@ CRC16 UART chỉ kiểm record UART. CRC8 payload chỉ kiểm protocol ứng d�
 
 ## Kiểm tra và build từ bản Git
 
-Chạy từ thư mục `hardware/r2d141` của repo vừa clone. Đặt Arm GNU Toolchain và GNU Make trên `PATH`, hoặc chọn bằng `--arm-bin`/`--make`; xem [README.md](README.md).
+Chạy từ thư mục `hardware/r2d141` của repo vừa clone. Đặt Arm GNU Toolchain trên `PATH`, hoặc chọn bằng `--arm-bin`. GNU Make là tùy chọn: khi không có bản tương thích, công cụ build bằng Python theo Makefile; dùng `--make` để chọn GNU Make cụ thể. Xem [README.md](README.md).
 
 ```sh
 python tools/release.py check

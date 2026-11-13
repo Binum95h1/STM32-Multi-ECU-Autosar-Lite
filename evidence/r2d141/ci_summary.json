@@ -1,0 +1,286 @@
+{
+  "validation_date": "2026-11-13",
+  "platform": "GitHub Actions / ubuntu-24.04",
+  "workflow_run": 43367090600,
+  "job_id": 131693950553,
+  "url": "https://github.com/Binum95h1/stm32-can-autosar-lite/actions/runs/43367090600",
+  "commit": "6df7cfcfb316357d3c10971025f85b20e88364a7",
+  "conclusion": "success",
+  "mcu_access": false,
+  "host": {
+    "status": "PASS",
+    "suites": 51,
+    "process_runs": 422,
+    "sanitizer": "UBSan",
+    "cases": [
+      {
+        "name": "main_n1",
+        "process_runs": 26,
+        "status": "PASS"
+      },
+      {
+        "name": "main_n2",
+        "process_runs": 26,
+        "status": "PASS"
+      },
+      {
+        "name": "main_report",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d0v0c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d0v0c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d0v1c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d0v1c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d1v0c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d1v0c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d1v1c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m0d1v1c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d0v0c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d0v0c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d0v1c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d0v1c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d1v0c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d1v0c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d1v1c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_m1d1v1c1",
+        "process_runs": 32,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_report",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_cap20",
+        "process_runs": 9,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_cap80",
+        "process_runs": 9,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_two_m0c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_two_m0c1",
+        "process_runs": 2,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_two_m1c0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "abs_two_m1c1",
+        "process_runs": 2,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_b0",
+        "process_runs": 25,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_b1",
+        "process_runs": 25,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_report",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_inject_b0",
+        "process_runs": 2,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_inject_b1",
+        "process_runs": 2,
+        "status": "PASS"
+      },
+      {
+        "name": "freeze_peer",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "common",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "watchdog",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "adc",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "can_tx_main",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "can_tx_abs",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "can_tx_airbag",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "can_rx_main",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "can_rx_abs",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "diag_main",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "diag_abs",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "diag_airbag",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "main_i2c",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "airbag_i2c_errors",
+        "process_runs": 6,
+        "status": "PASS"
+      },
+      {
+        "name": "lcd_recovery",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "pwm_pa10_probe0",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "pwm_pa10_probe1",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "pwm_pa8_probe1",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "throttle",
+        "process_runs": 1,
+        "status": "PASS"
+      },
+      {
+        "name": "direction_gpio",
+        "process_runs": 1,
+        "status": "PASS"
+      }
+    ]
+  },
+  "arm": {
+    "logic": "PASS_3_OF_3",
+    "run": "PASS_3_OF_3",
+    "backend": "GNU Make"
+  },
+  "artifact": {
+    "id": 14010373531,
+    "name": "r2d141-validation-reports",
+    "sha256": "65635db54130c991846cb0b6708c5295bc600eaa208789050af4923a092d7bd2",
+    "expires_at": "2026-12-13T04:41:40Z"
+  },
+  "board_acceptance": "PENDING",
+  "scope": "Source integrity, host regression with mocks/register models and ARM compilation/image checks; no physical ECU execution."
+}

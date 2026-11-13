@@ -25,7 +25,11 @@ Results, image hashes, tool versions and full compile/link logs are under [`evid
 
 The Windows host run compiled its first native suite, but the operating system blocked execution with `WinError 4551` (Application Control), including outside the Codex sandbox. This is recorded as an environment block in [`windows_validation.json`](../evidence/r2d141/windows_validation.json), not a successful host run.
 
-The repository's [Hardware source validation workflow](../.github/workflows/hardware-validation.yml) runs the exact-byte checks, all native suites with UBSan, tool/flash-guard models and all three ARM builds for both profiles on Ubuntu. It uploads JSON and text reports as an Actions artifact. The original 51-suite / 422-run result remains a supplied historical host result until a new workflow result is recorded.
+The repository's [Hardware source validation workflow](../.github/workflows/hardware-validation.yml) runs the exact-byte checks, all native suites with UBSan, tool/flash-guard models and all three ARM builds for both profiles on Ubuntu. It uploads JSON and text reports as an Actions artifact.
+
+The [first published CI run](https://github.com/Binum95h1/stm32-can-autosar-lite/actions/runs/43367090600) **passed** on source commit `6df7cfcfb316357d3c10971025f85b20e88364a7`. It completed **51 native suites / 422 process runs with UBSan**, plus the I2C receive model (718), buzzer model (102), quiet GPIO/startup models (28) and EcuM link guards (2), UART auditor (31), portable-build/release/flash models (24 combined groups), drive auditor (16), capture model (7) and UART exporter (5). Both ARM profiles passed **3/3 images**, using the GNU Make backend on Linux.
+
+[`ci_summary.json`](../evidence/r2d141/ci_summary.json) records the run, source commit and per-suite counts; [`ci_validation.log`](../evidence/r2d141/ci_validation.log) retains the validation section of the Actions job log. Complete compiler/regression reports are also available as the workflow's `r2d141-validation-reports` artifact, subject to the configured 30-day retention. The Windows Python backend and Linux GNU Make backend were each exercised successfully; the results are compiler-specific and are not claims of byte-identical images across toolchains.
 
 ## Scope
 
