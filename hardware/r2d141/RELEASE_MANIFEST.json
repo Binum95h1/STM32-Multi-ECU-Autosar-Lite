@@ -1,0 +1,33 @@
+{
+  "package_revision": "R2D141-TB6612-REPORT1",
+  "firmware_revision": "R2D141",
+  "date": "2026-11-05",
+  "status": "HOST_VALIDATED_ARM_AND_BOARD_PENDING",
+  "protocol": 2,
+  "mcu_build_inputs": 204,
+  "changed_mcu_inputs": [
+    "cdp_code/main_autosar_f103c8_port/App/main.c",
+    "cdp_code/main_autosar_f103c8_port/Swc/MainNodeS.c",
+    "cdp_code/abs_autosar_f103c8_can_r1/App/main.c",
+    "cdp_code/abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c",
+    "cdp_code/airbag_mpu6050_beep_r2/App/main.c",
+    "cdp_code/airbag_mpu6050_beep_r2/Swc/AirbagS.c"
+  ],
+  "unchanged_mcu_inputs": 198,
+  "source_manifest_sha256": "3fa5b9eb67cebac322b580c15698ee892e38f5114552aa560cd4728a6cf69d5f",
+  "host_suites": 51,
+  "host_process_runs": 422,
+  "host_sanitizer": "UBSan",
+  "host_evidence": "evidence/host_report1/result.json",
+  "arm_build_status": "PENDING",
+  "board_acceptance_status": "PENDING",
+  "uart_transport_root_cause": "UNCONFIRMED",
+  "baseline_revision": "R2D140",
+  "baseline_artifacts": "evidence/baseline_r2d140/accepted_run",
+  "system_test_case_count": 70,
+  "all_test_cases_hardware_pass": false,
+  "pcb_interface_changed": false,
+  "can_protocol_changed": false,
+  "control_algorithm_changed": false,
+  "runtime_timing_equivalence_measured": false
+}

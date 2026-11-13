@@ -1,0 +1,55 @@
+name: Hardware source validation
+
+on:
+  push:
+    paths:
+      - 'hardware/**'
+      - 'tools/hardware_manifest.py'
+      - '.gitattributes'
+      - '.github/workflows/hardware-validation.yml'
+  pull_request:
+    paths:
+      - 'hardware/**'
+      - 'tools/hardware_manifest.py'
+      - '.gitattributes'
+      - '.github/workflows/hardware-validation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install C toolchains
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y gcc make gcc-arm-none-eabi libnewlib-arm-none-eabi
+      - name: Verify exact source and distribution bytes
+        run: python tools/hardware_manifest.py
+      - name: Run native regression and tool tests with UBSan
+        working-directory: hardware/r2d141
+        run: python tools/release.py test --gcc gcc --out reports/ci_host
+      - name: Build all three logic-profile images
+        working-directory: hardware/r2d141
+        run: python tools/release.py build --profile logic --out reports/ci_logic
+      - name: Build all three run-profile images
+        working-directory: hardware/r2d141
+        run: python tools/release.py build --profile run --out reports/ci_run
+      - name: Preserve compiler and regression reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r2d141-validation-reports
+          path: |
+            hardware/r2d141/reports/**/*.json
+            hardware/r2d141/reports/**/*.txt
+            hardware/r2d141/reports/**/*.log
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,33 @@
+{
+  "MAIN": {
+    "flash_bytes": 18572,
+    "static_ram_bytes": 2584,
+    "sha256": "d35c44e0f250226da62adc3cc0bc5014ef6dd18419a22cd62f3d8afad8e536e6",
+    "ELF_BIN_match": true,
+    "vectors": "PASS",
+    "matching_raw_run_readbacks": [
+      "reports/flash_20261104_213724_133874/result.json",
+      "reports/flash_20261104_213813_966529/result.json"
+    ]
+  },
+  "ABS": {
+    "flash_bytes": 20635,
+    "static_ram_bytes": 2520,
+    "sha256": "7f8db5fdc659f9a9c666cdb45eed3016fc7072619ea119a88412c0848bd1a474",
+    "ELF_BIN_match": true,
+    "vectors": "PASS",
+    "matching_raw_run_readbacks": [
+      "reports/flash_20261104_214251_784400/result.json"
+    ]
+  },
+  "AIRBAG": {
+    "flash_bytes": 14103,
+    "static_ram_bytes": 2344,
+    "sha256": "991c5f99754ab456d6119e35a9a7c38bf7ba5ff60ab94dc29eeed7289bb0caa5",
+    "ELF_BIN_match": true,
+    "vectors": "PASS",
+    "matching_raw_run_readbacks": [
+      "reports/flash_20261104_214348_333827/result.json"
+    ]
+  }
+}

@@ -1,5 +1,21 @@
 # Source selection
 
+## R2D141 hardware package import
+
+The current hardware-oriented source comes from the supplied `AT_TB6612_R2D141_REPORT1` package. Its three ECU projects live together under `hardware/r2d141/cdp_code/`, preserving the original relative paths and all 204 MCU build inputs byte-for-byte. The original `source_manifest.json` and `RELEASE_MANIFEST.json` retain their original bytes and revision status. `hardware/r2d141/delivery_manifest.json` is a new manifest for the selected Git distribution, rather than the original archive's inventory.
+
+Included material consists of MCU source/headers, startup assembly, linker scripts, Makefiles, embedded host fixtures, the complete host regression suite, release/capture/audit/export tools, CMD wrappers, hardware/protocol contracts and the 70-case system test plan. The plan contains historical and pending statuses; its number of cases is not a hardware pass count.
+
+Portable tooling resolves local compiler paths, supports firmware builds without GNU Make, stores journals in ignored reports and requires an explicitly selected probe serial for flashing. These are tooling changes, not MCU firmware changes. Exact-byte Git attributes preserve the source and delivery guards across Windows and Linux checkouts. Run `python tools/hardware_manifest.py` to verify both inventories. After reviewing intentional tool/doc changes, `--write` refreshes only the distribution inventory; changed MCU inputs are rejected and require a separately reviewed firmware revision.
+
+Excluded material includes compiled firmware and PC executables, archives, third-party reference PDFs, old full evidence trees, the known-corrupt raw UART capture, personal machine paths and the long chronological handoff journal. Compact historical R2D140 build/readback JSONs are retained in `evidence/r2d140_baseline/` with their revision and limitations. Current repository validation lives separately in `evidence/r2d141/`.
+
+The original hardware package directory is unchanged. See `hardware_import.json` for provenance and `HARDWARE_VALIDATION.md` for the checks performed on this Git distribution.
+
+## Earlier six-firmware comparison snapshot
+
+The remainder of this document describes the older `benchmark/` import and its original validation evidence. Those sources and results have not been substituted with R2D141 files.
+
 The project title is an English translation of the title in the supplied research document. That document was used only for the title. Implementation descriptions and validation results come from the current code and newly executed software checks.
 
 ## Included

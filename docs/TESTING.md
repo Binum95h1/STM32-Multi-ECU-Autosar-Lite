@@ -1,5 +1,7 @@
 # Testing and validation
 
+This document describes the earlier six-firmware `benchmark/` snapshot. For the current three-ECU hardware package, use [R2D141 validation](HARDWARE_VALIDATION.md) and the [hardware README](../hardware/r2d141/README.md). All counts and sizes below apply only to the earlier snapshot.
+
 ## Firmware builds
 
 Run `python tools/build_firmware.py` from the repository root. This compiles all C sources and startup assembly, links an ELF with each project's `linker.ld`, prints section sizes and generates a binary image. All six projects passed this process for the published snapshot.

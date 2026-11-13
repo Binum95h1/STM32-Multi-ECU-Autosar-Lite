@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-13",
+  "platform": "Windows",
+  "mcu_access": false,
+  "source_manifest": "hardware/r2d141/source_manifest.json",
+  "mcu_inputs_unchanged": 204,
+  "arm_profiles": {
+    "logic": "PASS_3_OF_3",
+    "run": "PASS_3_OF_3"
+  },
+  "build_backend": "Python (checked-in Makefile recipes)",
+  "host_test": {
+    "status": "BLOCKED_BY_ENVIRONMENT",
+    "reason": "Windows Application Control refused execution of freshly compiled native test executables (WinError 4551). Same restriction outside the sandbox.",
+    "scope": "First native suite compiled successfully; no host runtime PASS is claimed for this Windows run. Full regression is delegated to GitHub Actions on Linux."
+  },
+  "board_acceptance": "PENDING",
+  "notes": "Source/compiler validation only. No programming, reset, serial capture or hardware runtime test was performed."
+}

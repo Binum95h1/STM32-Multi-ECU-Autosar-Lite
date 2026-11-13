@@ -1,0 +1,3 @@
+arm-none-eabi
+
+NATIVE_EXIT_CODE=0

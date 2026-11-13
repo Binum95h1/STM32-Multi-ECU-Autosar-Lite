@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source_inputs": 204,
+  "mcu_inputs_identical_to_accepted_OPT2": true,
+  "source_manifest_sha256": "aa6db138e206089534ad63e6c959a66d01c3a3e34de4d02d85e86e1e638bf782",
+  "run_flags_match_windows_build": true,
+  "run_macro_checks": {
+    "MAIN": {
+      "PROJECT_TEST_HOOKS": "0",
+      "PROJECT_IWDG_ENABLE": "0",
+      "PHYSICAL_MOTOR_COUNT": "1",
+      "ABS_PWM_MAX_PERCENT": "80",
+      "ABS_PWM_MOTOR1_PIN": "10"
+    },
+    "ABS": {
+      "PROJECT_TEST_HOOKS": "0",
+      "PROJECT_IWDG_ENABLE": "0",
+      "PHYSICAL_MOTOR_COUNT": "1",
+      "ABS_PWM_MAX_PERCENT": "80",
+      "ABS_PWM_MOTOR1_PIN": "10"
+    },
+    "AIRBAG": {
+      "PROJECT_TEST_HOOKS": "0",
+      "PROJECT_IWDG_ENABLE": "0",
+      "PHYSICAL_MOTOR_COUNT": "1",
+      "ABS_PWM_MAX_PERCENT": "80",
+      "ABS_PWM_MOTOR1_PIN": "10"
+    }
+  }
+}

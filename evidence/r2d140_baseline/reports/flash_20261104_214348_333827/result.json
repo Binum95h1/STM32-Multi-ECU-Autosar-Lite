@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "profile": "run",
+  "role": "AIRBAG",
+  "bytes": 14103,
+  "sha256": "991c5f99754ab456d6119e35a9a7c38bf7ba5ff60ab94dc29eeed7289bb0caa5",
+  "readback_sha256": "991c5f99754ab456d6119e35a9a7c38bf7ba5ff60ab94dc29eeed7289bb0caa5",
+  "target_asserted_by_user": "AIRBAG",
+  "physical_testing": "PENDING",
+  "hardware_access_attempted": true,
+  "explicit_reset_run": false
+}

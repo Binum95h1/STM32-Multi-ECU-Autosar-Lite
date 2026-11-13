@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "profile": "run",
+  "role": "ABS",
+  "bytes": 20635,
+  "sha256": "7f8db5fdc659f9a9c666cdb45eed3016fc7072619ea119a88412c0848bd1a474",
+  "readback_sha256": "7f8db5fdc659f9a9c666cdb45eed3016fc7072619ea119a88412c0848bd1a474",
+  "target_asserted_by_user": "ABS",
+  "physical_testing": "PENDING",
+  "hardware_access_attempted": true,
+  "explicit_reset_run": false
+}

@@ -1,0 +1,201 @@
+{
+  "revision": "R2D140",
+  "package_revision": "R2D140-TB6612-OPT2",
+  "status": "PASS",
+  "profile": "run",
+  "protocol": 2,
+  "hardware_access": false,
+  "toolchain": "arm-none-eabi-gcc.exe (GNU Tools for STM32 14.3.rel1.20251027-0700) 14.3.1 20250623\r\nCopyright (C) 2024 Free Software Foundation, Inc.\r\nThis is free software; see the source for copying conditions.  There is NO\r\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "flags": [
+    "-DABS_PWM_MAX_PERCENT=80",
+    "-DABS_PWM_MOTOR1_PIN=10",
+    "-DABS_PIN_PROBE=0",
+    "-DPHYSICAL_MOTOR_COUNT=1",
+    "-DPROJECT_IWDG_ENABLE=0",
+    "-DABS_MOTOR_OUTPUT_ENABLE=1",
+    "-DABS_RX_DIAGNOSTICS=1",
+    "-DABS_VERBOSE_LOG=0",
+    "-DABS_ENCODER_DIAGNOSTICS=1",
+    "-DABS_ENCODER_CALIBRATED=1",
+    "-DABS_COUNTS_PER_WHEEL_REV=1976.15f",
+    "-DABS_WHEEL_DIAMETER_MM=67.0f",
+    "-DAIRBAG_SENSOR_ONLY=0",
+    "-DAIRBAG_BUZZER_OUTPUT_ENABLE=1",
+    "-DAIRBAG_BUZZER_ON_MS=100U",
+    "-DAIRBAG_BUZZER_OFF_MS=100U"
+  ],
+  "source_manifest_sha256": "aa6db138e206089534ad63e6c959a66d01c3a3e34de4d02d85e86e1e638bf782",
+  "images": {
+    "MAIN": {
+      "bin": "firmware/MAIN/main_node_autosar_lite_f103.bin",
+      "elf": "firmware/MAIN/main_node_autosar_lite_f103.elf",
+      "bytes": 18572,
+      "sha256": "d35c44e0f250226da62adc3cc0bc5014ef6dd18419a22cd62f3d8afad8e536e6",
+      "checks": {
+        "bin_elf_match": true,
+        "flash_image_bytes": 18572,
+        "static_ram_bytes": 2584,
+        "static_ram_remaining_bytes": 17896,
+        "reserved_stack_min_bytes": 2048,
+        "vectors": "PASS",
+        "largest_compiler_stack_frames": [
+          {
+            "function": "Record",
+            "bytes": 360,
+            "kind": "static"
+          },
+          {
+            "function": "Det_VPrintf",
+            "bytes": 248,
+            "kind": "static"
+          },
+          {
+            "function": "Uart_Printf",
+            "bytes": 240,
+            "kind": "static"
+          },
+          {
+            "function": "MainNodeS_MainFunction",
+            "bytes": 112,
+            "kind": "static"
+          },
+          {
+            "function": "MainNodeS_SendCanDiagnosticIfDue",
+            "bytes": 88,
+            "kind": "static"
+          },
+          {
+            "function": "MainNodeS_SendCommandToAbs",
+            "bytes": 64,
+            "kind": "static"
+          },
+          {
+            "function": "Can_Write",
+            "bytes": 48,
+            "kind": "static"
+          },
+          {
+            "function": "MainNodeS_PollComRx",
+            "bytes": 48,
+            "kind": "static"
+          }
+        ],
+        "stack_scope": "Compiler per-function .su only; not complete call-chain/libc/IRQ high-water proof."
+      }
+    },
+    "ABS": {
+      "bin": "firmware/ABS/abs_autosar_reg_f103.bin",
+      "elf": "firmware/ABS/abs_autosar_reg_f103.elf",
+      "bytes": 20635,
+      "sha256": "7f8db5fdc659f9a9c666cdb45eed3016fc7072619ea119a88412c0848bd1a474",
+      "checks": {
+        "bin_elf_match": true,
+        "flash_image_bytes": 20635,
+        "static_ram_bytes": 2520,
+        "static_ram_remaining_bytes": 17960,
+        "reserved_stack_min_bytes": 2048,
+        "vectors": "PASS",
+        "largest_compiler_stack_frames": [
+          {
+            "function": "Record",
+            "bytes": 360,
+            "kind": "static"
+          },
+          {
+            "function": "Det_VPrintf",
+            "bytes": 248,
+            "kind": "static"
+          },
+          {
+            "function": "Uart_Printf",
+            "bytes": 240,
+            "kind": "static"
+          },
+          {
+            "function": "AbsNodeS_LogStep",
+            "bytes": 104,
+            "kind": "static"
+          },
+          {
+            "function": "Print_ABS_STAT",
+            "bytes": 88,
+            "kind": "static"
+          },
+          {
+            "function": "Encoder_Update",
+            "bytes": 64,
+            "kind": "static"
+          },
+          {
+            "function": "Can_Write",
+            "bytes": 48,
+            "kind": "static"
+          },
+          {
+            "function": "ComIf_SendAbsFeedback",
+            "bytes": 40,
+            "kind": "static"
+          }
+        ],
+        "stack_scope": "Compiler per-function .su only; not complete call-chain/libc/IRQ high-water proof."
+      }
+    },
+    "AIRBAG": {
+      "bin": "firmware/AIRBAG/airbag_mpu6050_beep_r2.bin",
+      "elf": "firmware/AIRBAG/airbag_mpu6050_beep_r2.elf",
+      "bytes": 14103,
+      "sha256": "991c5f99754ab456d6119e35a9a7c38bf7ba5ff60ab94dc29eeed7289bb0caa5",
+      "checks": {
+        "bin_elf_match": true,
+        "flash_image_bytes": 14103,
+        "static_ram_bytes": 2344,
+        "static_ram_remaining_bytes": 18136,
+        "reserved_stack_min_bytes": 2048,
+        "vectors": "PASS",
+        "largest_compiler_stack_frames": [
+          {
+            "function": "Record",
+            "bytes": 360,
+            "kind": "static"
+          },
+          {
+            "function": "Det_VPrintf",
+            "bytes": 248,
+            "kind": "static"
+          },
+          {
+            "function": "Uart_Printf",
+            "bytes": 240,
+            "kind": "static"
+          },
+          {
+            "function": "AirbagS_MainFunction",
+            "bytes": 224,
+            "kind": "static"
+          },
+          {
+            "function": "ComIf_SendAirbagStatus",
+            "bytes": 48,
+            "kind": "static"
+          },
+          {
+            "function": "Can_Write",
+            "bytes": 48,
+            "kind": "static"
+          },
+          {
+            "function": "CanIf_Transmit",
+            "bytes": 32,
+            "kind": "static"
+          },
+          {
+            "function": "PduR_ComTransmit",
+            "bytes": 32,
+            "kind": "static"
+          }
+        ],
+        "stack_scope": "Compiler per-function .su only; not complete call-chain/libc/IRQ high-water proof."
+      }
+    }
+  }
+}

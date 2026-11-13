@@ -1,0 +1,60 @@
+{
+  "import_date": "2026-11-13",
+  "source_package": "AT_TB6612_R2D141_REPORT1",
+  "firmware_revision": "R2D141",
+  "hardware_package_destination": "hardware/r2d141",
+  "source_manifest_sha256": "3fa5b9eb67cebac322b580c15698ee892e38f5114552aa560cd4728a6cf69d5f",
+  "original_release_manifest_sha256": "2469b4003959c64c612d109f9e9d956089d3e260f5cd7fd78347c6a6dc983479",
+  "original_delivery_manifest_sha256": "992d290c9fd9e1240a64412877dc7f0bc062bcea51e614d836ae8f8d329209be",
+  "unchanged_mcu_build_inputs": 204,
+  "original_status": "HOST_VALIDATED_ARM_AND_BOARD_PENDING",
+  "git_delivery_manifest": "hardware/r2d141/delivery_manifest.json",
+  "historical_evidence_archive_sha256": "9f8514bf95eecae912d15d60d6db09957fdc2b0e74f08faf599f7e20fa03678d",
+  "historical_evidence_records": [
+    {
+      "source": "evidence/baseline_r2d140/FREEZE_MANIFEST.json",
+      "destination": "evidence/r2d140_baseline/FREEZE_MANIFEST.json",
+      "sha256": "6495eb515cf99b472225c3b4fa317148039f92c94c2844c84d3b12614beb5eec"
+    },
+    {
+      "source": "evidence/baseline_r2d140/accepted_run/result.json",
+      "destination": "evidence/r2d140_baseline/accepted_run/result.json",
+      "sha256": "61197905aa6ba62416d39b85e5920643820e76817b9171b7fd529c1ff1e71ea4"
+    },
+    {
+      "source": "evidence/baseline_r2d140/host/freeze_artifact_audit.json",
+      "destination": "evidence/r2d140_baseline/host/freeze_artifact_audit.json",
+      "sha256": "5b0927e60a44873ec7d3dd856c87a3e3e4835747bbd03b40610aa6fc07e54ef9"
+    },
+    {
+      "source": "evidence/baseline_r2d140/host/freeze_source_audit.json",
+      "destination": "evidence/r2d140_baseline/host/freeze_source_audit.json",
+      "sha256": "44695ea42d15ef131d9048252f086de50a2e1cf28737b5488e8e0f9bb7a51863"
+    },
+    {
+      "archive": "OPT2_EVIDENCE_20261105_152425.zip",
+      "source": "reports/flash_20261104_213724_133874/result.json",
+      "destination": "evidence/r2d140_baseline/reports/flash_20261104_213724_133874/result.json",
+      "sha256": "804bb9a4eadd9f11cf998362eaa3e8e2597c99d133e26beb0e72eb5269dd7a3a"
+    },
+    {
+      "archive": "OPT2_EVIDENCE_20261105_152425.zip",
+      "source": "reports/flash_20261104_213813_966529/result.json",
+      "destination": "evidence/r2d140_baseline/reports/flash_20261104_213813_966529/result.json",
+      "sha256": "804bb9a4eadd9f11cf998362eaa3e8e2597c99d133e26beb0e72eb5269dd7a3a"
+    },
+    {
+      "archive": "OPT2_EVIDENCE_20261105_152425.zip",
+      "source": "reports/flash_20261104_214251_784400/result.json",
+      "destination": "evidence/r2d140_baseline/reports/flash_20261104_214251_784400/result.json",
+      "sha256": "ca18542af35a906c8445413616ffa664459788bc451eb83826e7310e8add398a"
+    },
+    {
+      "archive": "OPT2_EVIDENCE_20261105_152425.zip",
+      "source": "reports/flash_20261104_214348_333827/result.json",
+      "destination": "evidence/r2d140_baseline/reports/flash_20261104_214348_333827/result.json",
+      "sha256": "937a77da636e803649b5b0dde1983422a54e59a2861629af74cc65912cac3801"
+    }
+  ],
+  "scope": "Source import and selected historical records. Fresh validation recorded separately. No MCU access during import."
+}

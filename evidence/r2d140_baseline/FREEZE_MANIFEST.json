@@ -1,0 +1,61 @@
+{
+  "package_revision": "R2D140-TB6612-FREEZE1",
+  "firmware_revision": "R2D140",
+  "date": "2026-11-05",
+  "purpose": "Frozen academic demo source for report and PCB interface design",
+  "protocol": 2,
+  "profile": "run",
+  "source_manifest_sha256": "aa6db138e206089534ad63e6c959a66d01c3a3e34de4d02d85e86e1e638bf782",
+  "mcu_build_inputs": 204,
+  "mcu_source_identical_to_accepted_OPT2": true,
+  "accepted_build": "evidence/accepted_run/result.json",
+  "accepted_images": {
+    "MAIN": {
+      "flash_bytes": 18572,
+      "static_ram_bytes": 2584,
+      "sha256": "d35c44e0f250226da62adc3cc0bc5014ef6dd18419a22cd62f3d8afad8e536e6",
+      "ELF_BIN_match": true,
+      "vectors": "PASS",
+      "matching_raw_run_readbacks": [
+        "reports/flash_20261104_213724_133874/result.json",
+        "reports/flash_20261104_213813_966529/result.json"
+      ]
+    },
+    "ABS": {
+      "flash_bytes": 20635,
+      "static_ram_bytes": 2520,
+      "sha256": "7f8db5fdc659f9a9c666cdb45eed3016fc7072619ea119a88412c0848bd1a474",
+      "ELF_BIN_match": true,
+      "vectors": "PASS",
+      "matching_raw_run_readbacks": [
+        "reports/flash_20261104_214251_784400/result.json"
+      ]
+    },
+    "AIRBAG": {
+      "flash_bytes": 14103,
+      "static_ram_bytes": 2344,
+      "sha256": "991c5f99754ab456d6119e35a9a7c38bf7ba5ff60ab94dc29eeed7289bb0caa5",
+      "ELF_BIN_match": true,
+      "vectors": "PASS",
+      "matching_raw_run_readbacks": [
+        "reports/flash_20261104_214348_333827/result.json"
+      ]
+    }
+  },
+  "native_suites": 48,
+  "native_process_runs": 419,
+  "native_sanitizer": "UBSan",
+  "native_evidence": "evidence/host/result.json",
+  "review": "SOURCE_FREEZE_REVIEW.md",
+  "pcb_contract": "PCB_INTERFACE_CONTRACT.md",
+  "system_test_case_count": 62,
+  "all_test_cases_hardware_pass": false,
+  "known_open": [
+    "UART raw integrity root cause deferred",
+    "Physical CAN/I2C fault and timing evidence pending",
+    "Runtime stack high water pending"
+  ],
+  "original_evidence_archive_sha256": "9f8514bf95eecae912d15d60d6db09957fdc2b0e74f08faf599f7e20fa03678d",
+  "source_freeze_review_sha256": "ba2be06884d19ec8fd8dc229cb37c3688664924c51450fc511f16fa1533a8941",
+  "pcb_contract_sha256": "d3cb335e367b62ee1ed57aa4b77b2da8aaaab248745127293d091acc66fcfc00"
+}

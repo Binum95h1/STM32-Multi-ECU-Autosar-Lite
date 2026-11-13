@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "profile": "run",
+  "role": "MAIN",
+  "bytes": 18572,
+  "sha256": "d35c44e0f250226da62adc3cc0bc5014ef6dd18419a22cd62f3d8afad8e536e6",
+  "readback_sha256": "d35c44e0f250226da62adc3cc0bc5014ef6dd18419a22cd62f3d8afad8e536e6",
+  "target_asserted_by_user": "MAIN",
+  "physical_testing": "PENDING",
+  "hardware_access_attempted": true,
+  "explicit_reset_run": false
+}

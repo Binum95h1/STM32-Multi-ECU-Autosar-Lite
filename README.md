@@ -1,165 +1,81 @@
-# Design and Evaluation of a Multi-ECU CAN Communication System at the Register Level Based on a Simplified AUTOSAR Classic Architecture
+# STM32 CAN AUTOSAR-lite — Multi-ECU System
 
-A three-ECU embedded firmware project comparing a bare-metal implementation with a manually implemented, reduced AUTOSAR Classic-inspired architecture. Both versions implement the same application roles and use register-level STM32 bxCAN drivers.
+A three-ECU STM32F103C8 project with register-level CAN drivers and a handwritten, reduced AUTOSAR Classic-inspired architecture. The hardware setup connects a driver-input/LCD Main ECU, a TB6612 motor/encoder ABS ECU, and an MPU6050/buzzer Airbag ECU over a 500 kbit/s CAN bus.
 
-The repository contains the current Main, ABS and MPU6050 Airbag firmware, reproducible PC host tests, build instructions and results regenerated from the included source. The current firmware snapshot targets **STM32F103C8 / Cortex-M3**, including the Main ECU.
+The latest imported source is **R2D141 TB6612 REPORT1**, in [`hardware/r2d141`](hardware/r2d141). The earlier six-firmware bare-metal/AUTOSAR-lite comparison remains in [`benchmark`](benchmark); its code and measurements belong to a separate snapshot.
 
-## Current implementation
-
-| ECU | Role implemented in the source | Firmware variants |
-| --- | --- | --- |
-| Main | Read driver inputs, process Airbag and ABS messages, send control commands, update LCD/UART status | `main_baremetal`, `main_autosar` |
-| ABS | Process motor commands, control direction and PWM, calculate encoder-based wheel speed, report status and handle command timeout | `abs_baremetal`, `abs_autosar` |
-| Airbag | Read MPU6050 acceleration over I2C, detect and latch a collision indication, control a buzzer and send status | `airbag_baremetal`, `airbag_autosar` |
-
-The Airbag ECU is an educational collision-indication node; its actuator in this project is a buzzer.
-
-Implemented firmware features include:
-
-- Register-level CAN initialization, bit timing, receive filters, transmit mailboxes, receive interrupt handling and error-status access.
-- Classic CAN configuration at 500 kbit/s, with standard identifiers.
-- Application message counters, transmit retry handling and diagnostic messages.
-- Cooperative cyclic execution with millisecond time services.
-- Matching application roles in bare-metal and AUTOSAR-lite variants.
-- Native C host tests with mocked hardware, time and CAN driver boundaries.
-
-The reduced architecture is referred to as **AUTOSAR-lite** throughout this repository. Its RTE, communication interfaces and BSW/MCAL modules are handwritten for this project. This repository does not claim full AUTOSAR Classic compliance.
-
-## Architecture
+## Hardware and application flow
 
 ```text
-Bare-metal                      AUTOSAR-lite
-Application / SWC               Application / SWC
-    |                               |
-Bare CAN adapter                RTE
-    |                               |
-    |                           Communication interface
-    |                               |
-    |                           PduR -> CanIf
-    |                               |
-Register-level CAN driver       Register-level CAN driver
-    |                               |
-STM32 bxCAN                     STM32 bxCAN
+Throttle / brake / direction -> Main ECU -> CAN command -> ABS ECU -> TB6612 + motor
+                                 ^                         |
+                                 +----- speed / fault -----+
+MPU6050 -> Airbag ECU ------------+ collision / sensor health
+              |
+            Buzzer
 ```
 
-The other firmware modules provide platform types, configuration, time services, diagnostics and ECU-specific hardware interfaces. AUTOSAR-lite projects additionally contain startup and mode-management modules.
+Main combines driver inputs, peer freshness and fault status before sending motor commands. ABS applies command validation, neutral-arm and timeout interlocks, drives one GA25-370 motor through a TB6612, and reports encoder feedback. Airbag samples an MPU6050 and latches a collision indication; its educational actuator is a buzzer.
 
-## CAN message map
-
-| Standard CAN ID | Direction | Purpose |
+| ECU | Current project | Main interfaces |
 | --- | --- | --- |
-| `0x111` | Airbag -> Main | Collision indication and sequence counter |
-| `0x121` | Main -> ABS | Motor/control command |
-| `0x122` | ABS -> Main | Motor and wheel-speed feedback |
-| `0x211` | Main diagnostic output | CAN diagnostic status |
-| `0x212` | ABS diagnostic output | CAN diagnostic status |
-| `0x213` | Airbag diagnostic output | CAN diagnostic status |
+| Main | `main_autosar_f103c8_port` | Throttle PA4, brake PB0, direction PB1, LCD I2C PB6/PB7 |
+| ABS | `abs_autosar_f103c8_can_r1` | TB6612 PWM PA10, direction PB0/PB1, encoder PA0/PA1 |
+| Airbag | `airbag_mpu6050_beep_r2` | MPU6050 I2C PB6/PB7, buzzer PA10 |
 
-Payload packing and decoding are defined by the checked-in `Bare` and `EcuAbstraction/ComIf*` modules. Timing values and ECU-specific settings are in each project's `Config/Project_Cfg.h` and SWC configuration files.
+All three use STM32F103C8, an 8 MHz HSE / 72 MHz system clock, CAN RX/TX PA11/PA12 and UART TX PA2. The run profile selects one motor and an 80% PWM cap. See [wiring](hardware/r2d141/WIRING_DIRECT.md) and the [PCB interface contract](hardware/r2d141/PCB_INTERFACE_CONTRACT.md) for the complete setup.
+
+The software follows `SWC -> RTE -> ComIf -> PduR -> CanIf -> MCAL`, with cooperative scheduling, diagnostics and peer monitoring. This is an academic AUTOSAR-lite implementation; it does not claim full AUTOSAR Classic compliance or automotive deployment qualification.
+
+## CAN application protocol v2
+
+| Standard ID | Direction | Nominal period | Purpose |
+| --- | --- | --- | --- |
+| `0x121` | Main -> ABS | 20 ms | Throttle, brake and direction command |
+| `0x122` | ABS -> Main | 100 ms | Speed, motor state and fault feedback |
+| `0x111` | Airbag -> Main | 50 ms | Collision latch and sensor health |
+| `0x211` / `0x212` / `0x213` | ECU diagnostics | See contract | Diagnostic snapshots |
+
+Application frames require DLC 8, version 2, sequence/session checks and a custom CRC8. All three ECUs must use the matching protocol revision. The previous benchmark payloads are separate. Read the [byte layout and recovery rules](hardware/r2d141/CAN_CONTRACT.md).
+
+## Build and test the current source
+
+Requirements: Python 3.10+, Arm GNU Toolchain (`arm-none-eabi-gcc`, `objcopy`, `nm`, `size`) for firmware builds, and native GCC for host tests. Add the compilers to `PATH`, or use `--arm-bin` and `--gcc`. The release tool supports a Python build backend so GNU Make is optional.
+
+From the repository root:
+
+```sh
+python tools/hardware_manifest.py
+cd hardware/r2d141
+python tools/release.py check
+python tools/release.py test --out reports/host_local
+python tools/release.py build --profile logic --out reports/logic_local
+python tools/release.py build --profile run --out reports/run_local
+```
+
+Choose fresh output directory names for each run. Outputs stay under ignored `reports/`. These commands compile and test locally without programming or resetting a board. Optional Windows CMD wrappers are also included. Flashing is a separate explicit action documented in the [hardware package README](hardware/r2d141/README.md).
+
+## Evidence and revision status
+
+| Snapshot | Evidence scope |
+| --- | --- |
+| R2D140 historical hardware baseline | Supplied build and matching flash/readback records; the original review also reports bench observations. Selected historical JSON summaries are retained in [`evidence/r2d140_baseline`](evidence/r2d140_baseline). |
+| R2D141 REPORT1 | The original package records 51 host suites / 422 process runs and leaves ARM build and board acceptance pending. Repository validation is recorded separately in [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
+| Earlier six-firmware comparison | Saved ARM build and native parity results under the original `evidence/` directories; see [benchmark documentation](docs/BENCHMARK.md). |
+
+Programming/readback verifies image integrity; it does not establish runtime acceptance. Host tests use deterministic mocks and register models. Physical fault injection, UART transport integrity, timing/jitter, runtime stack high water and complete endurance acceptance remain open. Historical R2D140 evidence must not be relabelled as R2D141 hardware results.
 
 ## Repository layout
 
 ```text
-benchmark/
-  main_baremetal/        Main ECU, bare-metal
-  main_autosar/          Main ECU, AUTOSAR-lite
-  abs_baremetal/         ABS ECU, bare-metal
-  abs_autosar/           ABS ECU, AUTOSAR-lite
-  airbag_baremetal/      Airbag ECU, bare-metal
-  airbag_autosar/        Airbag ECU, AUTOSAR-lite
-  tools/
-    all3_ecu_host_test/  Current-source native C regression tests
-    measurement/        CAN traffic model and UART measurement-log parser
-tools/
-  build_firmware.py     Build all six firmware projects without GNU Make
-docs/
-  TESTING.md            Validation scope, commands and known limitations
-  SOURCE_SELECTION.md   Included source and excluded historical material
-  source_manifest.json  SHA-256 hashes of the unchanged firmware files
-evidence/
-  firmware_build/       Fresh ARM build summaries and logs
-  host_tests/           Fresh PC test summaries, cases, traces and source hashes
+hardware/r2d141/         Current three-ECU source, tools, tests and hardware contracts
+benchmark/              Earlier six-firmware bare-metal / AUTOSAR-lite comparison
+tools/hardware_manifest.py
+                        Frozen-source and Git distribution integrity check
+docs/                   Source selection, validation and comparison documentation
+evidence/r2d140_baseline/
+                        Selected historical build/readback summaries
+evidence/r2d141/         Validation of the imported source and portable tooling
 ```
 
-## Build the STM32 firmware
-
-Requirements: Python 3.10 or newer and an Arm GNU Toolchain containing `arm-none-eabi-gcc`, `arm-none-eabi-size` and `arm-none-eabi-objcopy`.
-
-From the repository root:
-
-```sh
-python tools/build_firmware.py
-```
-
-To build a single project:
-
-```sh
-python tools/build_firmware.py --project main_autosar
-```
-
-If ARM GCC is outside `PATH`, pass `--cc` with its full executable path. The helper reads the source lists and flags from the checked-in Makefiles; it supports the simple variable and wildcard syntax used by these six projects.
-
-Each project also retains its original Makefile. With GNU Make and the ARM toolchain available, for example:
-
-```sh
-make -C benchmark/main_autosar
-```
-
-Build outputs are generated inside the project folders and ignored by Git. Build logs and the size summary are written under `benchmark/results/firmware_build/`.
-
-## Run the software tests
-
-Requirements: Python 3.10 or newer and a **native PC GCC** compiler, such as MinGW-w64 GCC on Windows. The ARM cross-compiler is used for firmware builds; native GCC is used for PC execution.
-
-From the repository root:
-
-```sh
-python benchmark/tools/all3_ecu_host_test/run_all_3ecus.py --root benchmark
-```
-
-Use `--cc` to select a native compiler explicitly, or `--verbose` to print every case. Results and source hashes are regenerated under `benchmark/results/all3_ecu_host_test/`.
-
-## Validation snapshot
-
-All **six ARM firmware projects built successfully** from the source included here. The native C regression run produced:
-
-| ECU | PASS | REVIEW | FAIL | Bare-metal / AUTOSAR-lite output parity |
-| --- | ---: | ---: | ---: | ---: |
-| Main | 19 | 0 | 0 | 19/19 |
-| ABS | 16 | 1 | 0 | 17/17 |
-| Airbag | 31 | 0 | 0 | 31/31 |
-| Total | 66 | 1 | 0 | 67/67 |
-
-The ABS `first_seq_nonzero` case is **REVIEW**: the first received sequence value of 7 is counted as seven missing messages. The expected startup convention needs to be agreed before treating this case as a pass.
-
-Matching outputs demonstrate parity for the tested scenarios; they do not establish correctness for untested behavior. The PC tests exercise application and selected communication/interface code with mocked peripherals. They do not execute STM32 peripheral registers.
-
-### Firmware section-size comparison
-
-The following values were regenerated with the checked-in `-O0` build configuration. Flash is `text + data`; static RAM is `data + bss`, as reported by `arm-none-eabi-size`.
-
-| ECU | Bare-metal Flash (B) | AUTOSAR-lite Flash (B) | Bare-metal static RAM (B) | AUTOSAR-lite static RAM (B) |
-| --- | ---: | ---: | ---: | ---: |
-| Main F103 | 11,120 | 12,887 | 504 | 520 |
-| ABS F103 | 11,664 | 13,000 | 1,920 | 1,936 |
-| Airbag F103 | 9,246 | 10,239 | 348 | 368 |
-
-These are compiler/linker section totals, not measured runtime memory peaks. They exclude runtime stack/heap demand and are specific to the compiler and flags recorded in `evidence/firmware_build/`.
-
-## Evaluation tools
-
-`benchmark/tools/measurement/can_busload_model.py` estimates classic CAN serialization and priority contention from an input trace. Its built-in arithmetic/arbitration self-check can be run with:
-
-```sh
-python benchmark/tools/measurement/can_busload_model.py --self-test
-```
-
-This is a traffic model with synthetic background frames, not a bxCAN hardware emulator. A successful self-check does not establish an ECU latency result.
-
-`parse_bench_uart.py` parses complete `[BENCH]` records from a supplied UART log. It is included as a preparation tool; this repository does not include a fresh hardware timing capture or the separate profiling firmware snapshot.
-
-## Validation boundaries
-
-The evidence in this snapshot covers ARM compilation/linking and separate ECU logic tests on a PC. It does not establish physical CAN communication, bit timing on an actual bus, electrical behavior, hardware Bus-Off recovery, MCU execution time, DWT timing, jitter, WCET or end-to-end deadlines. The separate ECU test suite is not a current three-ECU closed-loop integration test.
-
-See [Testing and validation](docs/TESTING.md) for commands, trace locations and the remaining hardware work.
+The 204 MCU build inputs are imported byte-for-byte and checked against the supplied source manifest. Git-specific changes are limited to packaging, tooling and documentation. Generated firmware, executables, archives, machine settings and the long private handoff journal are excluded. See [source selection and provenance](docs/SOURCE_SELECTION.md).
