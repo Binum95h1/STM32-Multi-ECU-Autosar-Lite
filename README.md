@@ -6,14 +6,7 @@ The latest imported source is **R2D141 TB6612 REPORT1**, in [`hardware/r2d141`](
 
 ## Hardware and application flow
 
-```text
-Throttle / brake / direction -> Main ECU -> CAN command -> ABS ECU -> TB6612 + motor
-                                 ^                         |
-                                 +----- speed / fault -----+
-MPU6050 -> Airbag ECU ------------+ collision / sensor health
-              |
-            Buzzer
-```
+![Three-ECU hardware connections over CAN](docs/images/multi-ecu-hardware.png)
 
 Main combines driver inputs, peer freshness and fault status before sending motor commands. ABS applies command validation, neutral-arm and timeout interlocks, drives one GA25-370 motor through a TB6612, and reports encoder feedback. Airbag samples an MPU6050 and latches a collision indication; its educational actuator is a buzzer.
 
@@ -26,6 +19,10 @@ Main combines driver inputs, peer freshness and fault status before sending moto
 All three use STM32F103C8, an 8 MHz HSE / 72 MHz system clock, CAN RX/TX PA11/PA12 and UART TX PA2. The run profile selects one motor and an 80% PWM cap. See [wiring](hardware/r2d141/WIRING_DIRECT.md) and the [PCB interface contract](hardware/r2d141/PCB_INTERFACE_CONTRACT.md) for the complete setup.
 
 The software follows `SWC -> RTE -> ComIf -> PduR -> CanIf -> MCAL`, with cooperative scheduling, diagnostics and peer monitoring. This is an academic AUTOSAR-lite implementation; it does not claim full AUTOSAR Classic compliance or automotive deployment qualification.
+
+![AUTOSAR-lite CAN communication layers in each ECU](docs/images/autosar-lite-communication.png)
+
+The communication diagram shows the CAN path in each ECU; local I/O abstractions, scheduling and diagnostic services are omitted for clarity. Editable SVG versions: [hardware](docs/images/multi-ecu-hardware.svg) and [communication layers](docs/images/autosar-lite-communication.svg).
 
 ## CAN application protocol v2
 

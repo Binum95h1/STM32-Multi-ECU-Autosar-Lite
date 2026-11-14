@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1070" viewBox="0 0 1440 1070">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="60" y="35" width="360" height="65" fill="#f2f2f2" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="67.5" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">Main ECU</text>
+<rect x="60" y="145" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="180.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">MainNodeS</text>
+<polyline points="240,215 240,260" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,215.00 243.91,223.10 236.09,223.10" fill="#202020"/>
+<polygon points="240.00,260.00 236.09,251.90 243.91,251.90" fill="#202020"/>
+<rect x="60" y="260" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="295.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">RTE</text>
+<polyline points="240,330 240,375" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,330.00 243.91,338.10 236.09,338.10" fill="#202020"/>
+<polygon points="240.00,375.00 236.09,366.90 243.91,366.90" fill="#202020"/>
+<rect x="60" y="375" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="410.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">ComIf</text>
+<polyline points="240,445 240,490" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,445.00 243.91,453.10 236.09,453.10" fill="#202020"/>
+<polygon points="240.00,490.00 236.09,481.90 243.91,481.90" fill="#202020"/>
+<rect x="60" y="490" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="525.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">PduR</text>
+<polyline points="240,560 240,605" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,560.00 243.91,568.10 236.09,568.10" fill="#202020"/>
+<polygon points="240.00,605.00 236.09,596.90 243.91,596.90" fill="#202020"/>
+<rect x="60" y="605" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="640.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CanIf</text>
+<polyline points="240,675 240,720" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,675.00 243.91,683.10 236.09,683.10" fill="#202020"/>
+<polygon points="240.00,720.00 236.09,711.90 243.91,711.90" fill="#202020"/>
+<rect x="60" y="720" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="755.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">MCAL CAN Driver</text>
+<polyline points="240,790 240,835" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="240.00,790.00 243.91,798.10 236.09,798.10" fill="#202020"/>
+<polygon points="240.00,835.00 236.09,826.90 243.91,826.90" fill="#202020"/>
+<rect x="60" y="835" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="870.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">bxCAN</text>
+<polyline points="240,905 240,970" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="240" cy="970" r="2.5" fill="#202020"/>
+<rect x="540" y="35" width="360" height="65" fill="#f2f2f2" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="67.5" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">ABS ECU</text>
+<rect x="540" y="145" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="180.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">AbsNodeS</text>
+<polyline points="720,215 720,260" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,215.00 723.91,223.10 716.09,223.10" fill="#202020"/>
+<polygon points="720.00,260.00 716.09,251.90 723.91,251.90" fill="#202020"/>
+<rect x="540" y="260" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="295.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">RTE</text>
+<polyline points="720,330 720,375" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,330.00 723.91,338.10 716.09,338.10" fill="#202020"/>
+<polygon points="720.00,375.00 716.09,366.90 723.91,366.90" fill="#202020"/>
+<rect x="540" y="375" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="410.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">ComIf</text>
+<polyline points="720,445 720,490" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,445.00 723.91,453.10 716.09,453.10" fill="#202020"/>
+<polygon points="720.00,490.00 716.09,481.90 723.91,481.90" fill="#202020"/>
+<rect x="540" y="490" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="525.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">PduR</text>
+<polyline points="720,560 720,605" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,560.00 723.91,568.10 716.09,568.10" fill="#202020"/>
+<polygon points="720.00,605.00 716.09,596.90 723.91,596.90" fill="#202020"/>
+<rect x="540" y="605" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="640.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CanIf</text>
+<polyline points="720,675 720,720" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,675.00 723.91,683.10 716.09,683.10" fill="#202020"/>
+<polygon points="720.00,720.00 716.09,711.90 723.91,711.90" fill="#202020"/>
+<rect x="540" y="720" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="755.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">MCAL CAN Driver</text>
+<polyline points="720,790 720,835" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="720.00,790.00 723.91,798.10 716.09,798.10" fill="#202020"/>
+<polygon points="720.00,835.00 716.09,826.90 723.91,826.90" fill="#202020"/>
+<rect x="540" y="835" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="870.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">bxCAN</text>
+<polyline points="720,905 720,970" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="720" cy="970" r="2.5" fill="#202020"/>
+<rect x="1020" y="35" width="360" height="65" fill="#f2f2f2" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="67.5" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">Airbag ECU</text>
+<rect x="1020" y="145" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="180.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">AirbagS</text>
+<polyline points="1200,215 1200,260" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,215.00 1203.91,223.10 1196.09,223.10" fill="#202020"/>
+<polygon points="1200.00,260.00 1196.09,251.90 1203.91,251.90" fill="#202020"/>
+<rect x="1020" y="260" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="295.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">RTE</text>
+<polyline points="1200,330 1200,375" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,330.00 1203.91,338.10 1196.09,338.10" fill="#202020"/>
+<polygon points="1200.00,375.00 1196.09,366.90 1203.91,366.90" fill="#202020"/>
+<rect x="1020" y="375" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="410.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">ComIf</text>
+<polyline points="1200,445 1200,490" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,445.00 1203.91,453.10 1196.09,453.10" fill="#202020"/>
+<polygon points="1200.00,490.00 1196.09,481.90 1203.91,481.90" fill="#202020"/>
+<rect x="1020" y="490" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="525.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">PduR</text>
+<polyline points="1200,560 1200,605" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,560.00 1203.91,568.10 1196.09,568.10" fill="#202020"/>
+<polygon points="1200.00,605.00 1196.09,596.90 1203.91,596.90" fill="#202020"/>
+<rect x="1020" y="605" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="640.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CanIf</text>
+<polyline points="1200,675 1200,720" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,675.00 1203.91,683.10 1196.09,683.10" fill="#202020"/>
+<polygon points="1200.00,720.00 1196.09,711.90 1203.91,711.90" fill="#202020"/>
+<rect x="1020" y="720" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="755.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">MCAL CAN Driver</text>
+<polyline points="1200,790 1200,835" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1200.00,790.00 1203.91,798.10 1196.09,798.10" fill="#202020"/>
+<polygon points="1200.00,835.00 1196.09,826.90 1203.91,826.90" fill="#202020"/>
+<rect x="1020" y="835" width="360" height="70" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="870.0" font-family="Arial, sans-serif" font-size="25" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">bxCAN</text>
+<polyline points="1200,905 1200,970" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="1200" cy="970" r="2.5" fill="#202020"/>
+<polyline points="160,970 1280,970" fill="none" stroke="#202020" stroke-width="3"/>
+<text x="720" y="1020.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">CAN 500 kbit/s</text>
+</svg>

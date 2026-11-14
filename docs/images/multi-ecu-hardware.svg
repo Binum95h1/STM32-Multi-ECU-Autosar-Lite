@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="640" viewBox="0 0 1440 640">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="60" y="55" width="210" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="165.0" y="94.82" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">Throttle</text>
+<text x="165.0" y="125.18" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">Brake / Direction</text>
+<rect x="300" y="55" width="120" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="360.0" y="110.0" font-family="Arial, sans-serif" font-size="24" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">LCD</text>
+<rect x="540" y="55" width="220" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="650.0" y="94.82" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">TB6612</text>
+<text x="650.0" y="125.18" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">GA25-370 motor</text>
+<rect x="790" y="55" width="130" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="855.0" y="110.0" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">Encoder</text>
+<rect x="1020" y="55" width="160" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1100.0" y="110.0" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">MPU6050</text>
+<rect x="1220" y="55" width="160" height="110" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1300.0" y="110.0" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">Buzzer</text>
+<polyline points="165,165 165,270" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="165.00,270.00 161.09,261.90 168.91,261.90" fill="#202020"/>
+<polyline points="360,270 360,165" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="360.00,165.00 363.91,173.10 356.09,173.10" fill="#202020"/>
+<polyline points="650,270 650,165" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="650.00,165.00 653.91,173.10 646.09,173.10" fill="#202020"/>
+<polyline points="855,165 855,270" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="855.00,270.00 851.09,261.90 858.91,261.90" fill="#202020"/>
+<polyline points="1100,165 1100,270" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1100.00,270.00 1096.09,261.90 1103.91,261.90" fill="#202020"/>
+<polyline points="1300,270 1300,165" fill="none" stroke="#202020" stroke-width="2"/>
+<polygon points="1300.00,165.00 1303.91,173.10 1296.09,173.10" fill="#202020"/>
+<rect x="60" y="270" width="360" height="130" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="316.37" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">Main ECU</text>
+<text x="240.0" y="353.63" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">STM32F103C8</text>
+<polyline points="240,400 240,445" fill="none" stroke="#202020" stroke-width="2"/>
+<rect x="115" y="445" width="250" height="55" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="240.0" y="472.5" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CAN transceiver</text>
+<polyline points="240,500 240,535" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="240" cy="535" r="2.5" fill="#202020"/>
+<rect x="540" y="270" width="360" height="130" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="316.37" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">ABS ECU</text>
+<text x="720.0" y="353.63" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">STM32F103C8</text>
+<polyline points="720,400 720,445" fill="none" stroke="#202020" stroke-width="2"/>
+<rect x="595" y="445" width="250" height="55" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="720.0" y="472.5" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CAN transceiver</text>
+<polyline points="720,500 720,535" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="720" cy="535" r="2.5" fill="#202020"/>
+<rect x="1020" y="270" width="360" height="130" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="316.37" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">Airbag ECU</text>
+<text x="1200.0" y="353.63" font-family="Arial, sans-serif" font-size="27" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">STM32F103C8</text>
+<polyline points="1200,400 1200,445" fill="none" stroke="#202020" stroke-width="2"/>
+<rect x="1075" y="445" width="250" height="55" fill="white" stroke="#202020" stroke-width="2"/>
+<text x="1200.0" y="472.5" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" dominant-baseline="central" fill="#151515">CAN transceiver</text>
+<polyline points="1200,500 1200,535" fill="none" stroke="#202020" stroke-width="2"/>
+<circle cx="1200" cy="535" r="2.5" fill="#202020"/>
+<polyline points="160,535 1280,535" fill="none" stroke="#202020" stroke-width="3"/>
+<text x="720" y="585.0" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#151515">CAN 500 kbit/s</text>
+</svg>
