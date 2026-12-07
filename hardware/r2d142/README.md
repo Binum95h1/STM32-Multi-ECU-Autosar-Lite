@@ -24,4 +24,4 @@ python tools/release.py build --profile run --out reports/run_local
 
 Build tạo image cho MAIN, ABS và AIRBAG. Profile `logic` tắt đầu ra motor. Xem hướng dẫn chọn toolchain và serial ST-LINK trong [tài liệu công cụ](../r2d141/README.md).
 
-[Manifest gói gốc](RELEASE_MANIFEST.json) ghi 51 suite host, 438 lượt chạy với UBSan và build ARM đạt cho cả ba ECU ở profile `logic` và `run`. Nghiệm thu trên board vẫn ở trạng thái `PENDING`.
+[Manifest phát hành](RELEASE_MANIFEST.json) ghi 51 suite host, 438 lượt chạy với UBSan và build ARM đạt cho cả ba ECU ở profile `logic` và `run`. Chủ dự án xác nhận đã nạp firmware và chạy được trên PCB-R2. Phiên bản đã nạp và các ca thử trên board chưa được ghi trong [cập nhật phần cứng](../../README.md#pcb-r2-runtime-status).

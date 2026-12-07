@@ -1,6 +1,6 @@
 # Kết quả so sánh AUTOSAR-lite (R2D142) và Bare-metal (R2D142-BM1)
 
-Nhãn: **[V]** Verified = đo trực tiếp trên bản build thật (map/size/diff, build -Werror). **[S]** Simulated = co-simulation SIL chạy chính file ELF trên ISS Cortex-M3 (Unicorn) với mô hình chu kỳ, ngoại vi, bus CAN và motor. Chưa có số đo trên board (Pending).
+Nhãn: **[V]** Verified = đo trực tiếp trên bản build thật (map/size/diff, build -Werror). **[S]** Simulated = co-simulation SIL chạy chính file ELF trên ISS Cortex-M3 (Unicorn) với mô hình chu kỳ, ngoại vi, bus CAN và motor. Trạng thái chạy trên PCB-R2 được ghi tại [README của repo](../../README.md#pcb-r2-runtime-status).
 
 ## 1. Bộ nhớ [V]
 

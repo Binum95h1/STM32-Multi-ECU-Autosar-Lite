@@ -2,7 +2,7 @@
   "package_revision": "R2D142-TB6612-PCB1",
   "firmware_revision": "R2D142",
   "date": "2026-11-19",
-  "status": "HOST_VALIDATED_ARM_BUILT_BOARD_PENDING",
+  "status": "HOST_VALIDATED_ARM_BUILT_PCB_RUN_REPORTED",
   "protocol": 2,
   "mcu_build_inputs": 204,
   "changed_mcu_inputs": [
@@ -19,7 +19,14 @@
   "host_sanitizer": "UBSan",
   "host_evidence": "reports/r2d142_host/result.json",
   "arm_build_status": "PASS (arm-none-eabi-gcc 13.2.1 Linux, profiles logic + run; rebuild with STM32CubeIDE toolchain before flashing)",
-  "board_acceptance_status": "PENDING",
+  "board_acceptance_status": "BOARD_RUN_REPORTED",
+  "board_run_report": {
+    "reported_on": "2026-12-07",
+    "source": "Project owner confirmation",
+    "observation": "Firmware was flashed and ran on the physical PCB-R2.",
+    "firmware_revision_tested": null,
+    "test_cases_reported": null
+  },
   "uart_transport_root_cause": "UNCONFIRMED",
   "baseline_revision": "R2D141",
   "baseline_artifacts": "evidence/baseline_r2d140/accepted_run",

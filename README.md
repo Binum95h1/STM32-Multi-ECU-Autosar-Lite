@@ -58,13 +58,17 @@ Choose fresh output directory names for each run. Outputs stay under ignored `re
 
 | Snapshot | Evidence scope |
 | --- | --- |
-| R2D142 PCB1 | The source package records 51 host suites and 438 runs with UBSan, plus successful ARM builds for all three ECUs in both `logic` and `run`. Board acceptance is pending. See the [R2D142 package manifest](hardware/r2d142/RELEASE_MANIFEST.json). |
-| ATCE comparison | The supplied E1 results record 14/14 scenarios passing per architecture at both `-O0` and `-Os`. These are SIL results. PCB-R2 runtime acceptance is pending. [ATCE results](sil/atce/SIM_RESULTS.md) |
+| R2D142 PCB1 | The source package records 51 host suites and 438 runs with UBSan, plus successful ARM builds for all three ECUs in both `logic` and `run`. See the [release manifest](hardware/r2d142/RELEASE_MANIFEST.json). |
+| ATCE comparison | The supplied SIL results record 14/14 E1 criteria passing per architecture at both `-O0` and `-Os`. [ATCE results](sil/atce/SIM_RESULTS.md) |
 | R2D140 historical hardware baseline | Supplied build and matching flash/readback records; the original review also reports bench observations. Selected historical JSON summaries are retained in [`evidence/r2d140_baseline`](evidence/r2d140_baseline). |
 | R2D141 REPORT1 | Fresh checks passed: 51 host suites / 422 process runs with UBSan in GitHub Actions, and 3/3 ARM images for both `logic` and `run` on Windows and Linux. Board acceptance remains pending. Details: [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
 | Earlier six-firmware comparison | Saved ARM build and native parity results under the original `evidence/` directories; see [benchmark documentation](docs/BENCHMARK.md). |
 
 Programming/readback verifies image integrity; it does not establish runtime acceptance. Host tests use deterministic mocks and register models. Physical fault injection, UART transport integrity, timing/jitter, runtime stack high water and complete endurance acceptance remain open. Historical R2D140 evidence must not be relabelled as R2D141 hardware results.
+
+## PCB-R2 runtime status
+
+On 2026-12-07, the project owner confirmed that firmware was flashed and ran on the physical PCB-R2. The report records successful board operation with the firmware revision and test cases unspecified. The comparison tables report build and SIL results.
 
 ## Repository layout
 

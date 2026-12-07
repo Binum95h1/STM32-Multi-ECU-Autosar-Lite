@@ -42,6 +42,6 @@ Log boot hiện `FW=R2D142-BM1 ... ARCH=BAREMETAL`. Phép so sánh chạy cả b
 |---|---|
 | Build 3 ECU ở -O0 và -Os, `-Werror` | **Verified** (sandbox) |
 | Chức năng 3 ECU trong mô phỏng SIL, kịch bản 44 s, 14 tiêu chí | **Simulated**: 14/14 PASS, trình tự tín hiệu trùng AUTOSAR-lite |
-| Chạy trên board PCB-R2 | **Pending** (chưa nạp thử) |
+| Chạy trên board PCB-R2 | Chủ dự án xác nhận đã nạp firmware và chạy được trên PCB-R2. Bản đã nạp chưa được ghi trong [cập nhật phần cứng](../../README.md#pcb-r2-runtime-status). |
 
 Xem [phương pháp mô phỏng](../../sil/atce/) và [kết quả so sánh](../../sil/atce/SIM_RESULTS.md).
