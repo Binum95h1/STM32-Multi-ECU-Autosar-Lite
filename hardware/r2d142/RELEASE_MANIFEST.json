@@ -1,0 +1,33 @@
+{
+  "package_revision": "R2D142-TB6612-PCB1",
+  "firmware_revision": "R2D142",
+  "date": "2026-11-19",
+  "status": "HOST_VALIDATED_ARM_BUILT_BOARD_PENDING",
+  "protocol": 2,
+  "mcu_build_inputs": 204,
+  "changed_mcu_inputs": [
+    "cdp_code/abs_autosar_f103c8_can_r1/Config/Project_Cfg.h (ABS_STALL_MIN_PERCENT 15 -> 35)",
+    "cdp_code/abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c (REV string only)",
+    "cdp_code/main_autosar_f103c8_port/App/main.c (BOOT string only)",
+    "cdp_code/abs_autosar_f103c8_can_r1/App/main.c (BOOT string only)",
+    "cdp_code/airbag_mpu6050_beep_r2/App/main.c (BOOT string only)"
+  ],
+  "unchanged_mcu_inputs": 199,
+  "source_manifest_sha256": "af0f64b9b28939549b8f1babac3a2886d9721128bab6ebfec3775685bef2d2ac",
+  "host_suites": 51,
+  "host_process_runs": 438,
+  "host_sanitizer": "UBSan",
+  "host_evidence": "reports/r2d142_host/result.json",
+  "arm_build_status": "PASS (arm-none-eabi-gcc 13.2.1 Linux, profiles logic + run; rebuild with STM32CubeIDE toolchain before flashing)",
+  "board_acceptance_status": "PENDING",
+  "uart_transport_root_cause": "UNCONFIRMED",
+  "baseline_revision": "R2D141",
+  "baseline_artifacts": "evidence/baseline_r2d140/accepted_run",
+  "system_test_case_count": 70,
+  "all_test_cases_hardware_pass": false,
+  "pcb_interface_changed": false,
+  "can_protocol_changed": false,
+  "control_algorithm_changed": true,
+  "runtime_timing_equivalence_measured": false,
+  "change_reason": "PCB-R2 runs VM from 2S Li-ion (7.0-8.4 V). Stall monitor threshold 15 % was calibrated at VM 12 V and latched DTC_MOTOR_NO_RESPONSE during a slow throttle ramp before the gearmotor broke away (host case 34 reproduces on R2D141, passes on R2D142)."
+}

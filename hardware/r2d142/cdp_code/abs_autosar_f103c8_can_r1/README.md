@@ -1,0 +1,1 @@
+R2 active source. Build only via ../../tools/release.py and root profiles. See root README.md, CAN_CONTRACT.md and BENCH_PLAN.md. Directory name retained for layer/file continuity; this is protocol v2, not R1 firmware.

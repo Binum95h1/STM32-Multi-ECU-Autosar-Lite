@@ -1,6 +1,6 @@
-# The R2D141 source and delivery guards hash exact bytes on every platform.
-# Preserve the imported MCU files and packaged tools, including their line endings.
-hardware/r2d141/** -text whitespace=cr-at-eol
+# The source and delivery guards hash exact bytes on every platform.
+hardware/** -text whitespace=cr-at-eol
 # Imported firmware formatting is part of the frozen exact-byte snapshot.
 hardware/r2d141/cdp_code/** -whitespace
+hardware/r2d142/cdp_code/** -whitespace
 evidence/r2d140_baseline/** -text whitespace=cr-at-eol

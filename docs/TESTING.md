@@ -1,6 +1,6 @@
 # Testing and validation
 
-This document describes the earlier six-firmware `benchmark/` snapshot. For the current three-ECU hardware package, use [R2D141 validation](HARDWARE_VALIDATION.md) and the [hardware README](../hardware/r2d141/README.md). All counts and sizes below apply only to the earlier snapshot.
+This document describes the earlier six-firmware `benchmark/` snapshot. See the [R2D142 hardware README](../hardware/r2d142/README.md) for current build and test instructions and [R2D141 validation](HARDWARE_VALIDATION.md) for historical results. All counts and sizes below apply only to the earlier snapshot.
 
 ## Firmware builds
 

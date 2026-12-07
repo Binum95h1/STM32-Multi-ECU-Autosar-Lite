@@ -1,4 +1,4 @@
-> Historical six-firmware comparison snapshot. The newer hardware-oriented R2D141 package is documented in [the repository README](../README.md). All results below apply only to benchmark/.
+> Historical six-firmware comparison snapshot. The current hardware firmware is documented in [the repository README](../README.md). All results below apply only to benchmark/.
 
 # Design and Evaluation of a Multi-ECU CAN Communication System at the Register Level Based on a Simplified AUTOSAR Classic Architecture
 

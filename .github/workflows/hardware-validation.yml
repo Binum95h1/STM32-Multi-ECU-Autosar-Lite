@@ -34,22 +34,22 @@ jobs:
       - name: Verify exact source and distribution bytes
         run: python tools/hardware_manifest.py
       - name: Run native regression and tool tests with UBSan
-        working-directory: hardware/r2d141
+        working-directory: hardware/r2d142
         run: python tools/release.py test --gcc gcc --out reports/ci_host
       - name: Build all three logic-profile images
-        working-directory: hardware/r2d141
+        working-directory: hardware/r2d142
         run: python tools/release.py build --profile logic --out reports/ci_logic
       - name: Build all three run-profile images
-        working-directory: hardware/r2d141
+        working-directory: hardware/r2d142
         run: python tools/release.py build --profile run --out reports/ci_run
       - name: Preserve compiler and regression reports
         if: always()
         uses: actions/upload-artifact@v7.0.2
         with:
-          name: r2d141-validation-reports
+          name: r2d142-validation-reports
           path: |
-            hardware/r2d141/reports/**/*.json
-            hardware/r2d141/reports/**/*.txt
-            hardware/r2d141/reports/**/*.log
+            hardware/r2d142/reports/**/*.json
+            hardware/r2d142/reports/**/*.txt
+            hardware/r2d142/reports/**/*.log
           if-no-files-found: warn
           retention-days: 30

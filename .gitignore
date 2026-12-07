@@ -14,7 +14,7 @@
 
 # Local build and test output; selected evidence is stored in /evidence
 /benchmark/results/
-/hardware/r2d141/reports/
+/hardware/*/reports/
 **/build/
 **/bin/
 __pycache__/

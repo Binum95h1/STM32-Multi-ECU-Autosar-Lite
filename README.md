@@ -2,7 +2,7 @@
 
 A three-ECU STM32F103C8 project with register-level CAN drivers and a handwritten, reduced AUTOSAR Classic-inspired architecture. The hardware setup connects a driver-input/LCD Main ECU, a TB6612 motor/encoder ABS ECU, and an MPU6050/buzzer Airbag ECU over a 500 kbit/s CAN bus.
 
-The latest imported source is **R2D141 TB6612 REPORT1**, in [`hardware/r2d141`](hardware/r2d141). The earlier six-firmware bare-metal/AUTOSAR-lite comparison remains in [`benchmark`](benchmark); its code and measurements belong to a separate snapshot.
+The current hardware firmware is **R2D142 TB6612 PCB1**, in [`hardware/r2d142`](hardware/r2d142). It raises the ABS motor stall detection threshold from 15% to 35% PWM to address false faults during slow throttle application on the 2S battery PCB. [R2D141](hardware/r2d141) is the previous hardware revision. [`benchmark`](benchmark) contains the earlier six-firmware bare-metal and AUTOSAR-lite comparison.
 
 ## Hardware and application flow
 
@@ -43,19 +43,20 @@ From the repository root:
 
 ```sh
 python tools/hardware_manifest.py
-cd hardware/r2d141
+cd hardware/r2d142
 python tools/release.py check
 python tools/release.py test --out reports/host_local
 python tools/release.py build --profile logic --out reports/logic_local
 python tools/release.py build --profile run --out reports/run_local
 ```
 
-Choose fresh output directory names for each run. Outputs stay under ignored `reports/`. These commands compile and test locally without programming or resetting a board. Optional Windows CMD wrappers are also included. Flashing is a separate explicit action documented in the [hardware package README](hardware/r2d141/README.md).
+Choose fresh output directory names for each run. Outputs stay under ignored `reports/`. These commands compile and test locally without programming or resetting a board. Optional Windows CMD wrappers are also included. See the [R2D142 package README](hardware/r2d142/README.md) for revision details and tool documentation.
 
 ## Evidence and revision status
 
 | Snapshot | Evidence scope |
 | --- | --- |
+| R2D142 PCB1 | The source package records 51 host suites and 438 runs with UBSan, plus successful ARM builds for all three ECUs in both `logic` and `run`. Board acceptance is pending. See the [R2D142 package manifest](hardware/r2d142/RELEASE_MANIFEST.json). |
 | R2D140 historical hardware baseline | Supplied build and matching flash/readback records; the original review also reports bench observations. Selected historical JSON summaries are retained in [`evidence/r2d140_baseline`](evidence/r2d140_baseline). |
 | R2D141 REPORT1 | Fresh checks passed: 51 host suites / 422 process runs with UBSan in GitHub Actions, and 3/3 ARM images for both `logic` and `run` on Windows and Linux. Board acceptance remains pending. Details: [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
 | Earlier six-firmware comparison | Saved ARM build and native parity results under the original `evidence/` directories; see [benchmark documentation](docs/BENCHMARK.md). |
@@ -65,7 +66,8 @@ Programming/readback verifies image integrity; it does not establish runtime acc
 ## Repository layout
 
 ```text
-hardware/r2d141/         Current three-ECU source, tools, tests and hardware contracts
+hardware/r2d142/         Current three-ECU source, tools and tests
+hardware/r2d141/         Previous hardware revision and PCB/CAN contracts
 benchmark/              Earlier six-firmware bare-metal / AUTOSAR-lite comparison
 tools/hardware_manifest.py
                         Frozen-source and Git distribution integrity check

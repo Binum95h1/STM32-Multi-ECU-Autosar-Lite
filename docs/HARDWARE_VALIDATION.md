@@ -1,6 +1,6 @@
 # R2D141 Git distribution validation
 
-Validation date: 2026-11-13. All 204 MCU build inputs match the original R2D141 source manifest. `python tools/hardware_manifest.py` also verifies the selected Git distribution's tool/document hashes.
+Validation date: 2026-11-13. All 204 MCU build inputs match the original R2D141 source manifest. `python tools/hardware_manifest.py --revision r2d141` also verifies the selected Git distribution's tool and document hashes.
 
 The original package's `RELEASE_MANIFEST.json` remains unchanged as provenance: its ARM and board statuses describe the package before this Git import. Fresh compiler and host results belong to `evidence/r2d141/` and do not imply hardware acceptance.
 
