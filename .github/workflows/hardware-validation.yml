@@ -62,6 +62,7 @@ jobs:
             hardware/r2d142/reports/**/*.json
             hardware/r2d142/reports/**/*.txt
             hardware/r2d142/reports/**/*.log
+            sil/atce/build/firmware/**/build.log
             sil/atce/build/results/*.json
           if-no-files-found: warn
           retention-days: 30

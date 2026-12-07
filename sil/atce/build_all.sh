@@ -14,8 +14,8 @@ run_flags="$(python3 -c 'import sys; sys.path.insert(0, sys.argv[1]); from relea
 build_project() {
     local project="$1"
     shift
-    make -s -C "$project" clean > "$project/build.log" 2>&1
-    if ! make -s -C "$project" all "$@" >> "$project/build.log" 2>&1; then
+    if ! make -s -B -C "$project" all "$@" > "$project/build.log" 2>&1; then
+        echo "Build failed in $project" >&2
         tail -20 "$project/build.log" >&2
         return 1
     fi
