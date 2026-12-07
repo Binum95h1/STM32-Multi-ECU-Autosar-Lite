@@ -1,0 +1,5 @@
+unicorn==2.1.4
+capstone>=5,<6
+pyelftools
+matplotlib
+numpy

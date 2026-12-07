@@ -1,0 +1,140 @@
+{
+ "opt": "O0",
+ "signals": [
+  {
+   "signal": "0x121 BRAKE",
+   "transitions_autosar": 14,
+   "transitions_baremetal": 14,
+   "identical_sequence": true,
+   "max_dt_ms": 20.03,
+   "median_dt_ms": 0.03
+  },
+  {
+   "signal": "0x121 DIR",
+   "transitions_autosar": 3,
+   "transitions_baremetal": 3,
+   "identical_sequence": true,
+   "max_dt_ms": 0.04,
+   "median_dt_ms": 0.03
+  },
+  {
+   "signal": "0x122 STATE",
+   "transitions_autosar": 24,
+   "transitions_baremetal": 24,
+   "identical_sequence": true,
+   "max_dt_ms": 107.0,
+   "median_dt_ms": 19.01
+  },
+  {
+   "signal": "0x122 DTC",
+   "transitions_autosar": 7,
+   "transitions_baremetal": 7,
+   "identical_sequence": true,
+   "max_dt_ms": 107.0,
+   "median_dt_ms": 11.05
+  },
+  {
+   "signal": "0x111 DEPLOY",
+   "transitions_autosar": 3,
+   "transitions_baremetal": 3,
+   "identical_sequence": true,
+   "max_dt_ms": 8.04,
+   "median_dt_ms": 0.85
+  },
+  {
+   "signal": "0x111 HEALTH",
+   "transitions_autosar": 6,
+   "transitions_baremetal": 6,
+   "identical_sequence": true,
+   "max_dt_ms": 1.08,
+   "median_dt_ms": 1.06
+  },
+  {
+   "signal": "ABS AIN1/AIN2",
+   "transitions_autosar": 13,
+   "transitions_baremetal": 13,
+   "identical_sequence": true,
+   "max_dt_ms": 11.03,
+   "median_dt_ms": 3.0
+  },
+  {
+   "signal": "LCD row 0",
+   "transitions_autosar": 25,
+   "transitions_baremetal": 25,
+   "identical_sequence": true,
+   "max_dt_ms": 250.01,
+   "median_dt_ms": 0.03
+  },
+  {
+   "signal": "LCD row 1",
+   "transitions_autosar": 21,
+   "transitions_baremetal": 21,
+   "identical_sequence": true,
+   "max_dt_ms": 250.01,
+   "median_dt_ms": 0.01
+  },
+  {
+   "signal": "0x121 ADC",
+   "transitions_autosar": 131,
+   "transitions_baremetal": 131,
+   "identical_sequence": null,
+   "p50_abs_diff": 0,
+   "p99_abs_diff": 0,
+   "max_abs_diff": 3000
+  },
+  {
+   "signal": "0x122 SPEED",
+   "transitions_autosar": 88,
+   "transitions_baremetal": 87,
+   "identical_sequence": null,
+   "p50_abs_diff": 0,
+   "p99_abs_diff": 2,
+   "max_abs_diff": 44
+  },
+  {
+   "signal": "ABS PWM duty %",
+   "transitions_autosar": 747,
+   "transitions_baremetal": 746,
+   "identical_sequence": null,
+   "p50_abs_diff": 0.0,
+   "p99_abs_diff": 0.40000000000000036,
+   "max_abs_diff": 58.2
+  }
+ ],
+ "checks_autosar": {
+  "C1 slow throttle: motor starts, no DTC before brake (2-9 s)": true,
+  "C2 brake -> PWM 0 and STATE=BRAKE (9-10 s)": true,
+  "C3 no re-arm with throttle high after brake (10-11 s)": true,
+  "C4 re-arm after neutral, runs again (11-15 s)": true,
+  "C5 reverse: ramp-down, pins 01 later (15.5-19 s)": true,
+  "C6 blocked wheel -> DTC 0x2, LCD DRIVE FAULT (21-23.5 s)": true,
+  "C7 DTC 0x2 latched until ABS reset (23.5-24 s)": true,
+  "C8 collision -> DEPLOY=1, LCD AIRBAG: DANGER, PWM 0 (28-29 s)": true,
+  "C9 buzzer pattern while latched": true,
+  "C10 app-CRC-invalid command -> DTC 0x4 (34-35 s)": true,
+  "C11 DTC 0x4 auto-cleared while MAIN forces neutral (<=1.2 s), re-arm only after driver neutral": true,
+  "C12 MAIN off -> ABS DTC 0x1 CAN timeout (39-40 s)": true,
+  "C13 AIRBAG link lost -> LCD ECU COMM FAULT (42-43 s)": true,
+  "C14 no CPU fault / halt": true
+ },
+ "checks_baremetal": {
+  "C1 slow throttle: motor starts, no DTC before brake (2-9 s)": true,
+  "C2 brake -> PWM 0 and STATE=BRAKE (9-10 s)": true,
+  "C3 no re-arm with throttle high after brake (10-11 s)": true,
+  "C4 re-arm after neutral, runs again (11-15 s)": true,
+  "C5 reverse: ramp-down, pins 01 later (15.5-19 s)": true,
+  "C6 blocked wheel -> DTC 0x2, LCD DRIVE FAULT (21-23.5 s)": true,
+  "C7 DTC 0x2 latched until ABS reset (23.5-24 s)": true,
+  "C8 collision -> DEPLOY=1, LCD AIRBAG: DANGER, PWM 0 (28-29 s)": true,
+  "C9 buzzer pattern while latched": true,
+  "C10 app-CRC-invalid command -> DTC 0x4 (34-35 s)": true,
+  "C11 DTC 0x4 auto-cleared while MAIN forces neutral (<=1.2 s), re-arm only after driver neutral": true,
+  "C12 MAIN off -> ABS DTC 0x1 CAN timeout (39-40 s)": true,
+  "C13 AIRBAG link lost -> LCD ECU COMM FAULT (42-43 s)": true,
+  "C14 no CPU fault / halt": true
+ },
+ "frames_autosar": 3601,
+ "frames_baremetal": 3601,
+ "bus_load_autosar": 0.019617,
+ "bus_load_baremetal": 0.019617227272727272
+}

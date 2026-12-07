@@ -3,4 +3,5 @@ hardware/** -text whitespace=cr-at-eol
 # Imported firmware formatting is part of the frozen exact-byte snapshot.
 hardware/r2d141/cdp_code/** -whitespace
 hardware/r2d142/cdp_code/** -whitespace
+sil/atce/*.sh text eol=lf
 evidence/r2d140_baseline/** -text whitespace=cr-at-eol

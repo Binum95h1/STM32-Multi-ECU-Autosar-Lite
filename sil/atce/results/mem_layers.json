@@ -1,0 +1,296 @@
+{
+ "autosar/O0/MAIN": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 5442,
+   "BSW services": 1196,
+   "CanIf-lite": 419,
+   "PduR-lite": 400,
+   "Logging/UART": 1715,
+   "Other drivers": 2769,
+   "CAN driver": 2272,
+   "COM-lite": 1176,
+   "RTE": 366,
+   "C library": 4312
+  },
+  "ram": {
+   "BSW services": 27,
+   "CAN driver": 34,
+   "Application": 240,
+   "C library": 96,
+   "CanIf-lite": 5,
+   "PduR-lite": 5,
+   "Logging/UART": 2080,
+   "Other drivers": 23,
+   "COM-lite": 31
+  },
+  "flash_total": 20373,
+  "ram_total": 2541
+ },
+ "autosar/O0/ABS": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 7814,
+   "RTE": 406,
+   "CAN driver": 2340,
+   "Other drivers": 1377,
+   "Logging/UART": 1715,
+   "COM-lite": 1092,
+   "BSW services": 1362,
+   "CanIf-lite": 352,
+   "PduR-lite": 400,
+   "C library": 5624
+  },
+  "ram": {
+   "CAN driver": 38,
+   "Other drivers": 13,
+   "BSW services": 23,
+   "C library": 96,
+   "Application": 211,
+   "Logging/UART": 2080,
+   "COM-lite": 26,
+   "CanIf-lite": 5,
+   "PduR-lite": 5
+  },
+  "flash_total": 22788,
+  "ram_total": 2497
+ },
+ "autosar/O0/AIRBAG": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 2094,
+   "RTE": 280,
+   "CAN driver": 1772,
+   "Other drivers": 4074,
+   "Logging/UART": 1731,
+   "COM-lite": 570,
+   "BSW services": 902,
+   "CanIf-lite": 310,
+   "PduR-lite": 268,
+   "C library": 4112
+  },
+  "ram": {
+   "CAN driver": 18,
+   "Other drivers": 55,
+   "BSW services": 22,
+   "C library": 96,
+   "Application": 17,
+   "Logging/UART": 2080,
+   "COM-lite": 9,
+   "CanIf-lite": 5,
+   "PduR-lite": 5
+  },
+  "flash_total": 16419,
+  "ram_total": 2307
+ },
+ "baremetal/O0/MAIN": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 4996,
+   "Other drivers": 2167,
+   "BSW services": 697,
+   "Logging/UART": 1207,
+   "CAN driver": 1569,
+   "C library": 4204
+  },
+  "ram": {
+   "Application": 247,
+   "BSW services": 17,
+   "C library": 96,
+   "Other drivers": 11,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 15146,
+  "ram_total": 2457
+ },
+ "baremetal/O0/ABS": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 7155,
+   "Other drivers": 701,
+   "BSW services": 697,
+   "Logging/UART": 1207,
+   "CAN driver": 1653,
+   "C library": 5624
+  },
+  "ram": {
+   "Other drivers": 5,
+   "BSW services": 17,
+   "C library": 96,
+   "Application": 208,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 17343,
+  "ram_total": 2412
+ },
+ "baremetal/O0/AIRBAG": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 2611,
+   "Other drivers": 2618,
+   "BSW services": 697,
+   "Logging/UART": 1207,
+   "CAN driver": 1569,
+   "C library": 4112
+  },
+  "ram": {
+   "BSW services": 17,
+   "C library": 96,
+   "Application": 31,
+   "Other drivers": 26,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 13120,
+  "ram_total": 2256
+ },
+ "autosar/Os/MAIN": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 4465,
+   "BSW services": 620,
+   "CanIf-lite": 206,
+   "PduR-lite": 246,
+   "Logging/UART": 936,
+   "Other drivers": 1723,
+   "CAN driver": 1305,
+   "COM-lite": 596,
+   "RTE": 100,
+   "C library": 4312
+  },
+  "ram": {
+   "BSW services": 27,
+   "CAN driver": 34,
+   "Application": 240,
+   "C library": 96,
+   "CanIf-lite": 5,
+   "PduR-lite": 5,
+   "Logging/UART": 2080,
+   "Other drivers": 19,
+   "COM-lite": 31
+  },
+  "flash_total": 14815,
+  "ram_total": 2537
+ },
+ "autosar/Os/ABS": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 5840,
+   "RTE": 100,
+   "CAN driver": 1399,
+   "Other drivers": 795,
+   "Logging/UART": 944,
+   "COM-lite": 612,
+   "BSW services": 709,
+   "CanIf-lite": 186,
+   "PduR-lite": 242,
+   "C library": 5624
+  },
+  "ram": {
+   "CAN driver": 38,
+   "Other drivers": 13,
+   "BSW services": 23,
+   "C library": 96,
+   "Application": 202,
+   "Logging/UART": 2080,
+   "COM-lite": 26,
+   "CanIf-lite": 5,
+   "PduR-lite": 5
+  },
+  "flash_total": 16757,
+  "ram_total": 2488
+ },
+ "autosar/Os/AIRBAG": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 1748,
+   "RTE": 74,
+   "CAN driver": 989,
+   "Other drivers": 2332,
+   "Logging/UART": 952,
+   "COM-lite": 298,
+   "BSW services": 515,
+   "CanIf-lite": 176,
+   "PduR-lite": 162,
+   "C library": 4112
+  },
+  "ram": {
+   "CAN driver": 18,
+   "Other drivers": 55,
+   "BSW services": 22,
+   "C library": 96,
+   "Application": 17,
+   "Logging/UART": 2080,
+   "COM-lite": 9,
+   "CanIf-lite": 5,
+   "PduR-lite": 5
+  },
+  "flash_total": 11664,
+  "ram_total": 2307
+ },
+ "baremetal/Os/MAIN": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 3789,
+   "Other drivers": 1350,
+   "BSW services": 457,
+   "Logging/UART": 610,
+   "CAN driver": 842,
+   "C library": 4204
+  },
+  "ram": {
+   "Application": 247,
+   "BSW services": 17,
+   "C library": 96,
+   "Other drivers": 11,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 11558,
+  "ram_total": 2457
+ },
+ "baremetal/Os/ABS": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 5170,
+   "Other drivers": 447,
+   "BSW services": 457,
+   "Logging/UART": 610,
+   "CAN driver": 886,
+   "C library": 5624
+  },
+  "ram": {
+   "Other drivers": 5,
+   "BSW services": 17,
+   "C library": 96,
+   "Application": 208,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 13500,
+  "ram_total": 2412
+ },
+ "baremetal/Os/AIRBAG": {
+  "flash": {
+   "Startup/test": 306,
+   "Application": 1864,
+   "Other drivers": 1648,
+   "BSW services": 457,
+   "Logging/UART": 610,
+   "CAN driver": 842,
+   "C library": 4112
+  },
+  "ram": {
+   "BSW services": 17,
+   "C library": 96,
+   "Application": 31,
+   "Other drivers": 26,
+   "Logging/UART": 2060,
+   "CAN driver": 26
+  },
+  "flash_total": 9839,
+  "ram_total": 2256
+ }
+}

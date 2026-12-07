@@ -4,6 +4,10 @@
 
 The current hardware source is imported from `AT_TB6612_R2D142_PCB1` under [`hardware/r2d142`](../hardware/r2d142/). All 204 MCU build inputs and the source manifest match the supplied package byte-for-byte. The Git version keeps the portable build tooling from R2D141 and includes the R2D142 host test and UART audit updates. The previous hardware source and validation remain available under `hardware/r2d141/` and `evidence/r2d141/`.
 
+## PCB-R2 bare-metal and SIL comparison
+
+[`hardware/baremetal-r2-bm1`](../hardware/baremetal-r2-bm1/) contains the three-ECU firmware from `AT_BAREMETAL_R2_BM1`. [`sil/atce`](../sil/atce/) contains the source, report, JSON data and figures from `ATCE_SIL_COMPARE`. Its scripts resolve both firmware packages from the checkout and write regenerated outputs under `sil/atce/build/`. The supplied comparison results describe co-simulation and build artifacts. PCB-R2 runtime acceptance is pending.
+
 ## R2D141 hardware package import
 
 The previous hardware source comes from the supplied `AT_TB6612_R2D141_REPORT1` package. Its three ECU projects live together under `hardware/r2d141/cdp_code/`, preserving the original relative paths and all 204 MCU build inputs byte-for-byte. The original `source_manifest.json` and `RELEASE_MANIFEST.json` retain their original bytes and revision status. `hardware/r2d141/delivery_manifest.json` records the selected Git distribution.

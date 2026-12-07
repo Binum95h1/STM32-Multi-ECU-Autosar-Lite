@@ -1,0 +1,354 @@
+{
+ "autosar": {
+  "S1": {
+   "occurrences": [
+    {
+     "file": "abs_autosar_f103c8_can_r1/Config/Project_Cfg.h",
+     "line": 21,
+     "log_text_only": false
+    },
+    {
+     "file": "abs_autosar_f103c8_can_r1/EcuAbstraction/ComIf.c",
+     "line": 123,
+     "log_text_only": false
+    },
+    {
+     "file": "abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c",
+     "line": 267,
+     "log_text_only": true
+    },
+    {
+     "file": "abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c",
+     "line": 296,
+     "log_text_only": true
+    },
+    {
+     "file": "main_autosar_f103c8_port/Config/Project_Cfg.h",
+     "line": 20,
+     "log_text_only": false
+    },
+    {
+     "file": "main_autosar_f103c8_port/EcuAbstraction/ComIf.c",
+     "line": 36,
+     "log_text_only": false
+    },
+    {
+     "file": "main_autosar_f103c8_port/Mcal/Reg_F407_Original.h",
+     "line": 329,
+     "log_text_only": false
+    },
+    {
+     "file": "main_autosar_f103c8_port/Swc/MainNodeS.c",
+     "line": 190,
+     "log_text_only": false
+    },
+    {
+     "file": "main_autosar_f103c8_port/Swc/MainNodeS.c",
+     "line": 192,
+     "log_text_only": true
+    }
+   ],
+   "diff": {
+    "files": {
+     "abs_autosar_f103c8_can_r1/Config/Project_Cfg.h": [
+      1,
+      1
+     ],
+     "abs_autosar_f103c8_can_r1/EcuAbstraction/ComIf.c": [
+      1,
+      1
+     ],
+     "abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c": [
+      2,
+      2
+     ],
+     "main_autosar_f103c8_port/Config/Project_Cfg.h": [
+      1,
+      1
+     ],
+     "main_autosar_f103c8_port/EcuAbstraction/ComIf.c": [
+      1,
+      1
+     ],
+     "main_autosar_f103c8_port/Mcal/Reg_F407_Original.h": [
+      1,
+      1
+     ],
+     "main_autosar_f103c8_port/Swc/MainNodeS.c": [
+      2,
+      2
+     ]
+    },
+    "per_layer": {
+     "Configuration": {
+      "files": 2,
+      "added": 2,
+      "removed": 2
+     },
+     "COM-lite": {
+      "files": 2,
+      "added": 2,
+      "removed": 2
+     },
+     "Application (SWC)": {
+      "files": 2,
+      "added": 4,
+      "removed": 4
+     },
+     "Other": {
+      "files": 1,
+      "added": 1,
+      "removed": 1
+     }
+    },
+    "total_files": 7,
+    "total_lines": 18
+   }
+  },
+  "S2": {
+   "diff": {
+    "files": {
+     "abs_autosar_f103c8_can_r1/Bsw/PduR_Cfg.h": [
+      2,
+      1
+     ],
+     "abs_autosar_f103c8_can_r1/Bsw/PduR_PBcfg.c": [
+      2,
+      1
+     ],
+     "abs_autosar_f103c8_can_r1/Config/Project_Cfg.h": [
+      1,
+      0
+     ],
+     "abs_autosar_f103c8_can_r1/EcuAbstraction/ComIf.c": [
+      8,
+      0
+     ],
+     "abs_autosar_f103c8_can_r1/EcuAbstraction/ComIf.h": [
+      1,
+      0
+     ],
+     "abs_autosar_f103c8_can_r1/Rte/Rte_Abs.c": [
+      5,
+      0
+     ],
+     "abs_autosar_f103c8_can_r1/Rte/Rte_Abs.h": [
+      1,
+      0
+     ],
+     "abs_autosar_f103c8_can_r1/Swc/AbsNodeS.c": [
+      13,
+      0
+     ],
+     "main_autosar_f103c8_port/Bsw/PduR_Cfg.h": [
+      2,
+      1
+     ],
+     "main_autosar_f103c8_port/Bsw/PduR_PBcfg.c": [
+      2,
+      1
+     ],
+     "main_autosar_f103c8_port/Config/Project_Cfg.h": [
+      1,
+      0
+     ],
+     "main_autosar_f103c8_port/EcuAbstraction/ComIf.c": [
+      31,
+      1
+     ],
+     "main_autosar_f103c8_port/EcuAbstraction/ComIf.h": [
+      1,
+      0
+     ],
+     "main_autosar_f103c8_port/EcuAbstraction/ComIf_Types.h": [
+      8,
+      0
+     ],
+     "main_autosar_f103c8_port/Mcal/Can.c": [
+      6,
+      1
+     ],
+     "main_autosar_f103c8_port/Rte/Rte_Main.c": [
+      5,
+      0
+     ],
+     "main_autosar_f103c8_port/Rte/Rte_Main.h": [
+      1,
+      0
+     ],
+     "main_autosar_f103c8_port/Swc/MainNodeS.c": [
+      12,
+      2
+     ]
+    },
+    "per_layer": {
+     "PduR-lite": {
+      "files": 4,
+      "added": 8,
+      "removed": 4
+     },
+     "Configuration": {
+      "files": 2,
+      "added": 2,
+      "removed": 0
+     },
+     "COM-lite": {
+      "files": 5,
+      "added": 49,
+      "removed": 1
+     },
+     "RTE": {
+      "files": 4,
+      "added": 12,
+      "removed": 0
+     },
+     "Application (SWC)": {
+      "files": 2,
+      "added": 25,
+      "removed": 2
+     },
+     "CAN driver": {
+      "files": 1,
+      "added": 6,
+      "removed": 1
+     }
+    },
+    "total_files": 18,
+    "total_lines": 110
+   }
+  },
+  "S3": {
+   "files_with_fifo1_tokens": {
+    "abs_autosar_f103c8_can_r1/Bsw/EcuM.c": 1,
+    "abs_autosar_f103c8_can_r1/Mcal/Can.c": 14,
+    "abs_autosar_f103c8_can_r1/Mcal/Reg.h": 13,
+    "airbag_mpu6050_beep_r2/Mcal/Reg.h": 6,
+    "main_autosar_f103c8_port/Mcal/Can.c": 14,
+    "main_autosar_f103c8_port/Mcal/Reg.h": 9,
+    "main_autosar_f103c8_port/Mcal/Reg_F407_Original.h": 9
+   }
+  }
+ },
+ "baremetal": {
+  "S1": {
+   "occurrences": [
+    {
+     "file": "abs_bm/main.c",
+     "line": 5,
+     "log_text_only": false
+    },
+    {
+     "file": "abs_bm/main.c",
+     "line": 656,
+     "log_text_only": true
+    },
+    {
+     "file": "common/bm_proto.h",
+     "line": 14,
+     "log_text_only": false
+    },
+    {
+     "file": "main_bm/main.c",
+     "line": 5,
+     "log_text_only": false
+    },
+    {
+     "file": "main_bm/main.c",
+     "line": 180,
+     "log_text_only": false
+    },
+    {
+     "file": "main_bm/main.c",
+     "line": 207,
+     "log_text_only": true
+    },
+    {
+     "file": "main_bm/main.c",
+     "line": 449,
+     "log_text_only": true
+    }
+   ],
+   "diff": {
+    "files": {
+     "abs_bm/main.c": [
+      2,
+      2
+     ],
+     "common/bm_proto.h": [
+      1,
+      1
+     ],
+     "main_bm/main.c": [
+      4,
+      4
+     ]
+    },
+    "per_layer": {
+     "Application": {
+      "files": 2,
+      "added": 6,
+      "removed": 6
+     },
+     "Shared protocol header": {
+      "files": 1,
+      "added": 1,
+      "removed": 1
+     }
+    },
+    "total_files": 3,
+    "total_lines": 14
+   }
+  },
+  "S2": {
+   "diff": {
+    "files": {
+     "abs_bm/main.c": [
+      11,
+      0
+     ],
+     "common/bm_can.c": [
+      13,
+      0
+     ],
+     "common/bm_can.h": [
+      1,
+      0
+     ],
+     "common/bm_proto.h": [
+      1,
+      0
+     ],
+     "main_bm/main.c": [
+      13,
+      2
+     ]
+    },
+    "per_layer": {
+     "Application": {
+      "files": 2,
+      "added": 24,
+      "removed": 2
+     },
+     "CAN driver": {
+      "files": 2,
+      "added": 14,
+      "removed": 0
+     },
+     "Shared protocol header": {
+      "files": 1,
+      "added": 1,
+      "removed": 0
+     }
+    },
+    "total_files": 5,
+    "total_lines": 41
+   }
+  },
+  "S3": {
+   "files_with_fifo1_tokens": {
+    "common/bm_can.c": 17,
+    "common/bm_reg.h": 3
+   }
+  }
+ }
+}

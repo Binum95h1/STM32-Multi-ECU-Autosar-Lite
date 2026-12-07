@@ -1,0 +1,14 @@
+{
+ "arch": "autosar",
+ "bus_load_during": 0.9999119444444444,
+ "app_frames_during": 0,
+ "abs_pwm_cut_ms": 283.06977777777774,
+ "abs_dtc1_reported_ms": null,
+ "main_brake_frame_ms": 1001.2820555555555,
+ "first_0x121_after_release_ms": 0.8020555555555555,
+ "main_health": [
+  "[MAIN HEALTH] STOP=0 ARM=1 AIR_AGE=36 ABS_AGE=89 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5",
+  "[MAIN HEALTH] STOP=67 ARM=0 AIR_AGE=1036 ABS_AGE=1089 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5",
+  "[MAIN HEALTH] STOP=64 ARM=0 AIR_AGE=28 ABS_AGE=33 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5"
+ ]
+}

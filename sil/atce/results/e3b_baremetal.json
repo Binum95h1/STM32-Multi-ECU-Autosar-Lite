@@ -1,0 +1,14 @@
+{
+ "arch": "baremetal",
+ "bus_load_during": 0.9999393472222222,
+ "app_frames_during": 0,
+ "abs_pwm_cut_ms": 282.05776388888887,
+ "abs_dtc1_reported_ms": null,
+ "main_brake_frame_ms": 1001.2546527777777,
+ "first_0x121_after_release_ms": 0.7746527777777777,
+ "main_health": [
+  "[MAIN HEALTH] STOP=0 ARM=1 AIR_AGE=40 ABS_AGE=96 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5",
+  "[MAIN HEALTH] STOP=67 ARM=0 AIR_AGE=1040 ABS_AGE=1096 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5",
+  "[MAIN HEALTH] STOP=64 ARM=0 AIR_AGE=34 ABS_AGE=46 SENSOR=1 RESTART=0,0 DUP=0,0 DROP=0 LOOP=5"
+ ]
+}

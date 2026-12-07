@@ -1,0 +1,86 @@
+{
+ "autosar/O0/MAIN": {
+  "flash": 20401,
+  "ram": 2576,
+  "text": 20073,
+  "data": 84,
+  "bss": 2492
+ },
+ "autosar/O0/ABS": {
+  "flash": 22813,
+  "ram": 2520,
+  "text": 22485,
+  "data": 84,
+  "bss": 2436
+ },
+ "autosar/O0/AIRBAG": {
+  "flash": 16449,
+  "ram": 2336,
+  "text": 16113,
+  "data": 92,
+  "bss": 2244
+ },
+ "baremetal/O0/MAIN": {
+  "flash": 15169,
+  "ram": 2480,
+  "text": 14841,
+  "data": 84,
+  "bss": 2396
+ },
+ "baremetal/O0/ABS": {
+  "flash": 17353,
+  "ram": 2432,
+  "text": 17025,
+  "data": 84,
+  "bss": 2348
+ },
+ "baremetal/O0/AIRBAG": {
+  "flash": 13137,
+  "ram": 2272,
+  "text": 12809,
+  "data": 84,
+  "bss": 2188
+ },
+ "autosar/Os/MAIN": {
+  "flash": 14841,
+  "ram": 2560,
+  "text": 14513,
+  "data": 84,
+  "bss": 2476
+ },
+ "autosar/Os/ABS": {
+  "flash": 16777,
+  "ram": 2504,
+  "text": 16449,
+  "data": 84,
+  "bss": 2420
+ },
+ "autosar/Os/AIRBAG": {
+  "flash": 11697,
+  "ram": 2336,
+  "text": 11361,
+  "data": 92,
+  "bss": 2244
+ },
+ "baremetal/Os/MAIN": {
+  "flash": 11565,
+  "ram": 2480,
+  "text": 11237,
+  "data": 84,
+  "bss": 2396
+ },
+ "baremetal/Os/ABS": {
+  "flash": 13505,
+  "ram": 2432,
+  "text": 13177,
+  "data": 84,
+  "bss": 2348
+ },
+ "baremetal/Os/AIRBAG": {
+  "flash": 9845,
+  "ram": 2272,
+  "text": 9517,
+  "data": 84,
+  "bss": 2188
+ }
+}

@@ -2,7 +2,9 @@
 
 A three-ECU STM32F103C8 project with register-level CAN drivers and a handwritten, reduced AUTOSAR Classic-inspired architecture. The hardware setup connects a driver-input/LCD Main ECU, a TB6612 motor/encoder ABS ECU, and an MPU6050/buzzer Airbag ECU over a 500 kbit/s CAN bus.
 
-The current hardware firmware is **R2D142 TB6612 PCB1**, in [`hardware/r2d142`](hardware/r2d142). It raises the ABS motor stall detection threshold from 15% to 35% PWM to address false faults during slow throttle application on the 2S battery PCB. [R2D141](hardware/r2d141) is the previous hardware revision. [`benchmark`](benchmark) contains the earlier six-firmware bare-metal and AUTOSAR-lite comparison.
+The current AUTOSAR-lite firmware is **R2D142 TB6612 PCB1**, in [`hardware/r2d142`](hardware/r2d142). It raises the ABS motor stall detection threshold from 15% to 35% PWM to address false faults during slow throttle application on the 2S battery PCB. The matching PCB-R2 baseline is [bare-metal R2D142-BM1](hardware/baremetal-r2-bm1), with firmware for all three ECUs. [R2D141](hardware/r2d141) and [`benchmark`](benchmark) are historical snapshots.
+
+The [ATCE software-in-the-loop comparison](sil/atce) runs both sets of firmware ELFs in the same Cortex-M3, peripheral and CAN models. It includes the [comparison report](sil/atce/SIM_RESULTS.md), source, JSON results and figures.
 
 ## Hardware and application flow
 
@@ -57,6 +59,7 @@ Choose fresh output directory names for each run. Outputs stay under ignored `re
 | Snapshot | Evidence scope |
 | --- | --- |
 | R2D142 PCB1 | The source package records 51 host suites and 438 runs with UBSan, plus successful ARM builds for all three ECUs in both `logic` and `run`. Board acceptance is pending. See the [R2D142 package manifest](hardware/r2d142/RELEASE_MANIFEST.json). |
+| ATCE comparison | The supplied E1 results record 14/14 scenarios passing per architecture at both `-O0` and `-Os`. These are SIL results. PCB-R2 runtime acceptance is pending. [ATCE results](sil/atce/SIM_RESULTS.md) |
 | R2D140 historical hardware baseline | Supplied build and matching flash/readback records; the original review also reports bench observations. Selected historical JSON summaries are retained in [`evidence/r2d140_baseline`](evidence/r2d140_baseline). |
 | R2D141 REPORT1 | Fresh checks passed: 51 host suites / 422 process runs with UBSan in GitHub Actions, and 3/3 ARM images for both `logic` and `run` on Windows and Linux. Board acceptance remains pending. Details: [`docs/HARDWARE_VALIDATION.md`](docs/HARDWARE_VALIDATION.md). |
 | Earlier six-firmware comparison | Saved ARM build and native parity results under the original `evidence/` directories; see [benchmark documentation](docs/BENCHMARK.md). |
@@ -67,7 +70,10 @@ Programming/readback verifies image integrity; it does not establish runtime acc
 
 ```text
 hardware/r2d142/         Current three-ECU source, tools and tests
+hardware/baremetal-r2-bm1/
+                        Three-ECU bare-metal baseline for the PCB-R2 comparison
 hardware/r2d141/         Previous hardware revision and PCB/CAN contracts
+sil/atce/                ELF co-simulation source, analysis, results and figures
 benchmark/              Earlier six-firmware bare-metal / AUTOSAR-lite comparison
 tools/hardware_manifest.py
                         Frozen-source and Git distribution integrity check
