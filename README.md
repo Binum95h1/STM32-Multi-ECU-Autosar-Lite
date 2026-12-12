@@ -8,6 +8,10 @@ The [ATCE software-in-the-loop comparison](sil/atce) runs both sets of firmware 
 
 ## Hardware and application flow
 
+[Browse the PCB-R2 design files](docs/designs/README.md) for the system block diagram, firmware flowcharts, SCH-R5 schematics, board renders and drill map.
+
+![PCB-R2 top view](docs/designs/pcb_3d_renders/05_system_top.png)
+
 ![Three-ECU hardware connections over CAN](docs/images/multi-ecu-hardware.png)
 
 Main combines driver inputs, peer freshness and fault status before sending motor commands. ABS applies command validation, neutral-arm and timeout interlocks, drives one GA25-370 motor through a TB6612, and reports encoder feedback. Airbag samples an MPU6050 and latches a collision indication; its educational actuator is a buzzer.
